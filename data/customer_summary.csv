@@ -1,0 +1,794 @@
+Customer ID,Customer Name,Segment,sales_2016,sales_2017,lifetime_sales,last_purchase_date,customer_status,recency_days,frequency,R,F,M,rfm_segment,risk_level,declining_activity,revenue_difference
+AA-10315,Alex Avila,Consumer,4406.07,374.48,5563.56,2017-06-29,Retained,185,5,2,2,5,At-Risk,Medium Risk,Yes,-4031.59
+AA-10375,Allen Armold,Consumer,530.29,206.73,1056.39,2017-12-11,Retained,20,9,5,4,2,Loyal,Active,Yes,-323.56
+AA-10480,Andrew Allen,Consumer,1747.5,15.55,1790.51,2017-04-15,Retained,260,4,1,1,3,At-Risk,Medium Risk,Yes,-1731.95
+AA-10645,Anna Andreadi,Consumer,1668.18,12.96,5086.93,2017-11-05,Retained,56,6,3,2,5,High-Value,Active,Yes,-1655.22
+AB-10015,Aaron Bergman,Consumer,563.94,0.0,886.16,2016-11-10,Lost,416,3,1,1,1,Lost,High Risk,No,-563.94
+AB-10060,Adam Bellavance,Home Office,4800.82,2936.26,7755.62,2017-11-06,Retained,55,8,3,3,5,High-Value,Active,No,-1864.55
+AB-10105,Adrian Barton,Consumer,10403.86,2291.04,14473.57,2017-11-19,Retained,42,10,4,4,5,High-Value,Active,Yes,-8112.82
+AB-10150,Aimee Bixby,Consumer,15.55,230.66,966.71,2017-11-19,Retained,42,5,4,2,2,Potential Loyalist,Active,No,215.1
+AB-10165,Alan Barnes,Consumer,0.0,416.27,1113.84,2017-12-05,Returning,26,8,5,3,2,Potential Loyalist,Active,No,416.27
+AB-10255,Alejandro Ballentine,Home Office,65.01,738.67,914.53,2017-07-17,Retained,167,9,2,4,1,At-Risk,Low Risk,No,673.67
+AB-10600,Ann Blume,Corporate,0.0,1475.05,1515.86,2017-11-10,Returning,51,4,4,1,2,Potential Loyalist,Active,No,1475.05
+AC-10420,Alyssa Crouse,Corporate,57.58,162.16,925.8,2017-05-12,Retained,233,3,1,1,1,Lost,Medium Risk,No,104.58
+AC-10450,Amy Cox,Consumer,1244.03,3459.6,5527.85,2017-12-19,Retained,12,7,5,3,5,High-Value,Active,No,2215.57
+AC-10615,Ann Chong,Corporate,0.0,2386.93,2537.69,2017-12-24,Returning,7,5,5,2,3,Potential Loyalist,Active,No,2386.93
+AC-10660,Anna Chung,Consumer,322.25,143.73,657.32,2017-03-23,Retained,283,5,1,2,1,Lost,Medium Risk,Yes,-178.52
+AD-10180,Alan Dominguez,Home Office,0.0,5433.89,6106.88,2017-12-01,Returning,30,8,4,3,5,High-Value,Active,No,5433.89
+AF-10870,Art Ferguson,Consumer,1681.53,363.6,2052.91,2017-11-19,Retained,42,7,4,3,3,Potential Loyalist,Active,Yes,-1317.93
+AF-10885,Art Foster,Consumer,53.7,0.0,861.56,2016-11-10,Lost,416,4,1,1,1,Lost,High Risk,No,-53.7
+AG-10270,Alejandro Grove,Consumer,2374.73,15.01,2582.9,2017-03-27,Retained,279,5,1,2,3,At-Risk,Medium Risk,Yes,-2359.72
+AG-10300,Aleksandra Gannaway,Corporate,81.94,5.96,367.55,2017-09-03,Retained,119,4,2,1,1,Lost,Low Risk,Yes,-75.98
+AG-10330,Alex Grayson,Consumer,248.82,412.15,660.97,2017-12-22,Retained,9,5,5,2,1,Potential Loyalist,Active,No,163.33
+AG-10390,Allen Goldenen,Consumer,37.46,19.76,200.94,2017-09-07,Retained,115,5,2,2,1,Lost,Low Risk,No,-17.69
+AG-10495,Andrew Gjertsen,Corporate,19.3,114.38,2356.86,2017-10-13,Retained,79,8,3,3,3,Needs Attention,Active,No,95.08
+AG-10525,Andy Gerbode,Corporate,0.0,0.0,1455.04,2015-09-07,Inactive before 2016,846,4,1,1,2,Lost,High Risk,No,0.0
+AG-10675,Anna Gayman,Consumer,3026.28,202.82,3489.04,2017-09-24,Retained,98,7,3,3,4,High-Value,Low Risk,Yes,-2823.47
+AG-10765,Anthony Garverick,Home Office,0.0,40.85,170.58,2017-10-14,Returning,78,4,3,1,1,Needs Attention,Active,No,40.85
+AG-10900,Arthur Gainer,Consumer,1338.9,604.91,4510.8,2017-09-25,Retained,97,10,3,4,5,High-Value,Low Risk,Yes,-733.99
+AH-10030,Aaron Hawkins,Corporate,86.45,18.7,1744.7,2017-12-18,Retained,13,7,5,3,3,Potential Loyalist,Active,Yes,-67.75
+AH-10075,Adam Hart,Corporate,1321.11,1921.0,3250.34,2017-11-26,Retained,35,10,4,4,4,High-Value,Active,No,599.89
+AH-10120,Adrian Hane,Home Office,660.54,815.84,1735.51,2017-10-31,Retained,61,7,3,3,2,Needs Attention,Active,No,155.3
+AH-10195,Alan Haines,Corporate,1410.07,44.45,1587.45,2017-11-05,Retained,56,4,3,1,2,Needs Attention,Active,Yes,-1365.62
+AH-10210,Alan Hwang,Consumer,16.5,3300.64,4805.34,2017-12-24,Retained,7,9,5,4,5,High-Value,Active,No,3284.14
+AH-10465,Amy Hunt,Consumer,71.09,577.49,2495.39,2017-05-14,Retained,231,5,1,2,3,At-Risk,Medium Risk,No,506.4
+AH-10585,Angele Hood,Consumer,35.4,255.22,738.5,2017-12-09,Retained,22,4,5,1,1,Potential Loyalist,Active,No,219.82
+AH-10690,Anna Häberlin,Corporate,5764.77,0.0,7888.29,2016-11-15,Lost,411,12,1,5,5,At-Risk,High Risk,No,-5764.77
+AI-10855,Arianne Irving,Consumer,1467.13,581.63,4375.79,2017-12-17,Retained,14,10,5,4,5,High-Value,Active,Yes,-885.5
+AJ-10780,Anthony Jacobs,Corporate,7.43,789.37,4867.34,2017-10-16,Retained,76,7,3,3,5,High-Value,Active,No,781.93
+AJ-10795,Anthony Johnson,Corporate,1529.86,1295.02,4501.39,2017-07-17,Retained,167,7,2,3,5,At-Risk,Low Risk,No,-234.83
+AJ-10945,Ashley Jarboe,Consumer,301.96,648.07,1839.24,2017-10-06,Retained,86,7,3,3,3,Needs Attention,Active,No,346.11
+AJ-10960,Astrea Jones,Consumer,0.0,10.64,629.25,2017-10-17,Returning,75,3,3,1,1,Needs Attention,Active,No,10.64
+AM-10360,Alice McCarthy,Corporate,57.24,308.72,814.01,2017-12-02,Retained,29,5,4,2,1,Potential Loyalist,Active,No,251.48
+AM-10705,Anne McFarland,Consumer,1264.14,2207.22,5664.02,2017-07-21,Retained,163,8,2,3,5,At-Risk,Low Risk,No,943.08
+AO-10810,Anthony O'Donnell,Corporate,161.28,0.0,161.28,2016-08-16,Lost,502,1,1,1,1,Lost,High Risk,No,-161.28
+AP-10720,Anne Pryor,Home Office,1311.93,138.38,1638.55,2017-11-19,Retained,42,8,4,3,2,Potential Loyalist,Active,Yes,-1173.55
+AP-10915,Arthur Prichep,Consumer,1339.27,436.63,3323.56,2017-09-23,Retained,99,10,3,4,4,High-Value,Low Risk,Yes,-902.64
+AR-10345,Alex Russell,Corporate,0.0,100.08,1055.69,2017-09-10,Returning,112,4,2,1,2,Lost,Low Risk,No,100.08
+AR-10405,Allen Rosenblatt,Corporate,0.0,1730.64,2236.13,2017-08-27,Returning,126,5,2,2,3,At-Risk,Low Risk,No,1730.64
+AR-10510,Andrew Roberts,Consumer,89.97,10.8,264.86,2017-12-16,Retained,15,5,5,2,1,Potential Loyalist,Active,Yes,-79.17
+AR-10540,Andy Reiter,Consumer,27.24,5820.58,6608.45,2017-12-24,Retained,7,6,5,2,5,High-Value,Active,No,5793.34
+AR-10570,Anemone Ratner,Consumer,88.15,0.0,88.15,2016-07-14,Lost,535,1,1,1,1,Lost,High Risk,No,-88.15
+AR-10825,Anthony Rawles,Corporate,2096.15,2375.35,4523.34,2017-11-02,Retained,59,8,3,3,5,High-Value,Active,No,279.2
+AS-10045,Aaron Smayling,Corporate,509.07,2475.85,3050.69,2017-10-03,Retained,89,7,3,3,4,High-Value,Active,No,1966.78
+AS-10090,Adam Shillingsburg,Consumer,620.83,841.36,3255.31,2017-12-02,Retained,29,9,4,4,4,High-Value,Active,No,220.53
+AS-10135,Adrian Shami,Home Office,4.18,54.64,58.82,2017-11-19,Retained,42,2,4,1,1,Potential Loyalist,Active,No,50.46
+AS-10225,Alan Schoenberger,Corporate,165.6,1851.58,4260.78,2017-12-08,Retained,23,5,5,2,4,High-Value,Active,No,1685.98
+AS-10240,Alan Shonely,Consumer,131.08,59.18,584.61,2017-06-21,Retained,193,7,2,3,1,At-Risk,Medium Risk,Yes,-71.91
+AS-10285,Alejandro Savely,Corporate,3097.92,116.31,3214.24,2017-12-11,Retained,20,6,5,2,4,High-Value,Active,Yes,-2981.61
+AS-10630,Ann Steele,Home Office,13.28,409.14,833.4,2017-09-29,Retained,93,7,3,3,1,Needs Attention,Low Risk,No,395.86
+AT-10435,Alyssa Tate,Home Office,43.46,1107.61,1171.81,2017-12-09,Retained,22,6,5,2,2,Potential Loyalist,Active,No,1064.15
+AT-10735,Annie Thurman,Consumer,405.24,514.98,3831.86,2017-12-17,Retained,14,10,5,4,4,High-Value,Active,No,109.74
+AW-10840,Anthony Witt,Consumer,0.0,606.23,649.38,2017-12-10,Returning,21,4,5,1,1,Potential Loyalist,Active,No,606.23
+AW-10930,Arthur Wiediger,Home Office,1669.46,711.36,2852.97,2017-11-14,Retained,47,7,4,3,4,High-Value,Active,Yes,-958.1
+AY-10555,Andy Yotov,Corporate,66.98,222.03,497.01,2017-12-16,Retained,15,4,5,1,1,Potential Loyalist,Active,No,155.06
+AZ-10750,Annie Zypern,Consumer,918.97,121.54,1622.02,2017-07-23,Retained,161,6,2,2,2,Lost,Low Risk,Yes,-797.43
+BB-10990,Barry Blumstein,Corporate,61.7,32.28,744.34,2017-09-16,Retained,106,5,2,2,1,Lost,Low Risk,No,-29.42
+BB-11545,Brenda Bowman,Corporate,2129.3,4586.26,6765.73,2017-12-02,Retained,29,9,4,4,5,High-Value,Active,No,2456.96
+BC-11125,Becky Castell,Home Office,399.52,1395.57,2933.68,2017-06-11,Retained,203,9,2,4,4,At-Risk,Medium Risk,No,996.05
+BD-11320,Bill Donatelli,Consumer,2472.07,613.86,5718.52,2017-11-27,Retained,34,12,4,5,5,High-Value,Active,Yes,-1858.2
+BD-11500,Bradley Drucker,Consumer,0.0,3372.63,4411.24,2017-11-25,Returning,36,6,4,2,5,High-Value,Active,No,3372.63
+BD-11560,Brendan Dodson,Home Office,0.0,168.58,320.54,2017-03-27,Returning,279,2,1,1,1,Lost,Medium Risk,No,168.58
+BD-11605,Brian Dahlen,Consumer,619.6,253.82,3288.47,2017-09-24,Retained,98,7,3,3,4,High-Value,Low Risk,Yes,-365.77
+BD-11620,Brian DeCherney,Consumer,645.35,582.07,1538.11,2017-10-22,Retained,70,6,3,2,2,Needs Attention,Active,No,-63.28
+BD-11635,Brian Derr,Consumer,0.0,71.0,582.65,2017-12-21,Returning,10,3,5,1,1,Potential Loyalist,Active,No,71.0
+BD-11725,Bruce Degenhardt,Consumer,46.72,1113.87,1526.5,2017-09-28,Retained,94,6,3,2,2,Needs Attention,Low Risk,No,1067.15
+BD-11770,Bryan Davis,Consumer,412.91,245.55,658.47,2017-02-06,Retained,328,6,1,2,1,Lost,Medium Risk,No,-167.36
+BE-11335,Bill Eplett,Home Office,102.92,4101.76,4204.68,2017-09-02,Retained,120,5,2,2,4,At-Risk,Low Risk,No,3998.84
+BE-11410,Bobby Elias,Consumer,1741.22,520.22,2261.44,2017-09-23,Retained,99,5,3,2,3,Needs Attention,Low Risk,Yes,-1221.01
+BE-11455,Brad Eason,Home Office,273.92,979.63,1727.65,2017-04-20,Retained,255,6,1,2,2,Lost,Medium Risk,No,705.71
+BF-10975,Barbara Fisher,Corporate,328.54,20.66,599.8,2017-09-30,Retained,92,7,3,3,1,Needs Attention,Low Risk,Yes,-307.88
+BF-11005,Barry Franz,Home Office,579.57,739.74,1333.88,2017-11-21,Retained,40,4,4,1,2,Potential Loyalist,Active,No,160.17
+BF-11020,Barry Französisch,Corporate,822.56,1008.78,2888.51,2017-10-17,Retained,75,8,3,3,4,High-Value,Active,No,186.22
+BF-11080,Bart Folk,Consumer,0.0,258.28,272.95,2017-12-05,Returning,26,3,5,1,1,Potential Loyalist,Active,No,258.28
+BF-11170,Ben Ferrer,Home Office,1484.35,1858.38,5907.97,2017-12-14,Retained,17,11,5,5,5,High-Value,Active,No,374.02
+BF-11215,Benjamin Farhat,Home Office,692.94,835.7,1585.16,2017-10-26,Retained,66,4,3,1,2,Needs Attention,Active,No,142.76
+BF-11275,Beth Fritzler,Corporate,0.0,403.29,791.99,2017-11-03,Returning,58,3,3,1,1,Needs Attention,Active,No,403.29
+BG-11035,Barry Gonzalez,Consumer,82.41,698.24,2798.95,2017-12-02,Retained,29,8,4,3,4,High-Value,Active,No,615.83
+BG-11695,Brooke Gillingham,Corporate,1685.48,62.62,1874.17,2017-11-24,Retained,37,6,4,2,3,Potential Loyalist,Active,Yes,-1622.86
+BG-11740,Bruce Geld,Consumer,397.78,546.68,1006.36,2017-11-03,Retained,58,6,3,2,2,Needs Attention,Active,No,148.9
+BH-11710,Brosina Hoffman,Consumer,1094.25,583.77,6255.35,2017-12-07,Retained,24,8,5,3,5,High-Value,Active,No,-510.48
+BK-11260,Berenike Kampe,Consumer,6.96,68.32,659.14,2017-10-14,Retained,78,6,3,2,1,Needs Attention,Active,No,61.36
+BM-11140,Becky Martin,Consumer,892.94,356.79,11789.63,2017-02-26,Retained,308,4,1,1,5,At-Risk,Medium Risk,Yes,-536.15
+BM-11575,Brendan Murry,Corporate,433.8,235.15,808.16,2017-09-21,Retained,101,6,3,2,1,Needs Attention,Low Risk,No,-198.65
+BM-11650,Brian Moss,Corporate,2.91,5683.37,7294.18,2017-11-27,Retained,34,11,4,5,5,High-Value,Active,No,5680.47
+BM-11785,Bryan Mills,Consumer,468.36,23.08,1338.84,2017-05-26,Retained,219,10,2,4,2,At-Risk,Medium Risk,Yes,-445.28
+BN-11470,Brad Norvell,Corporate,0.0,60.3,265.3,2017-12-06,Returning,25,4,5,1,1,Potential Loyalist,Active,No,60.3
+BN-11515,Bradley Nguyen,Consumer,821.22,127.41,1459.34,2017-12-21,Retained,10,5,5,2,2,Potential Loyalist,Active,Yes,-693.81
+BO-11350,Bill Overfelt,Corporate,1646.3,1036.43,2682.73,2017-08-15,Retained,138,5,2,2,3,At-Risk,Low Risk,No,-609.87
+BO-11425,Bobby Odegard,Consumer,0.0,124.75,130.83,2017-10-16,Returning,76,2,3,1,1,Needs Attention,Active,No,124.75
+BP-11050,Barry Pond,Corporate,885.12,76.06,983.42,2017-10-08,Retained,84,5,3,2,2,Needs Attention,Active,Yes,-809.06
+BP-11095,Bart Pistole,Corporate,68.95,1238.78,2442.04,2017-12-13,Retained,18,12,5,5,3,Loyal,Active,No,1169.83
+BP-11155,Becky Pak,Consumer,514.24,73.68,1697.86,2017-10-02,Retained,90,6,3,2,2,Needs Attention,Active,Yes,-440.56
+BP-11185,Ben Peterman,Corporate,754.02,1711.4,3675.86,2017-12-29,Retained,2,9,5,4,4,High-Value,Active,No,957.38
+BP-11230,Benjamin Patterson,Consumer,27.62,70.98,1181.49,2017-11-21,Retained,40,5,4,2,2,Potential Loyalist,Active,No,43.36
+BP-11290,Beth Paige,Consumer,1273.69,943.19,2475.16,2017-12-18,Retained,13,7,5,3,3,Potential Loyalist,Active,No,-330.5
+BS-11365,Bill Shonely,Corporate,9199.78,0.0,10501.65,2016-06-20,Lost,559,5,1,2,5,At-Risk,High Risk,No,-9199.78
+BS-11380,Bill Stewart,Corporate,0.0,3284.86,3887.83,2017-12-02,Returning,29,5,4,2,4,High-Value,Active,No,3284.86
+BS-11590,Brendan Sweed,Corporate,33.4,701.96,2454.93,2017-11-25,Retained,36,6,4,2,3,Potential Loyalist,Active,No,668.56
+BS-11665,Brian Stugart,Consumer,1328.13,0.0,3288.11,2016-05-27,Lost,583,3,1,1,4,At-Risk,High Risk,No,-1328.13
+BS-11755,Bruce Stewart,Consumer,933.95,506.62,2562.38,2017-12-29,Retained,2,7,5,3,3,Potential Loyalist,Active,No,-427.33
+BS-11800,Bryan Spruell,Home Office,0.0,760.8,949.43,2017-04-09,Returning,266,2,1,1,1,Lost,Medium Risk,No,760.8
+BT-11305,Beth Thompson,Home Office,0.0,277.71,2567.66,2017-01-28,Returning,337,5,1,2,3,At-Risk,Medium Risk,No,277.71
+BT-11395,Bill Tyler,Corporate,9.58,399.67,2186.61,2017-03-03,Retained,303,6,1,2,3,At-Risk,Medium Risk,No,390.09
+BT-11440,Bobby Trafton,Consumer,149.16,0.0,603.88,2016-06-18,Lost,561,4,1,1,1,Lost,High Risk,No,-149.16
+BT-11485,Brad Thomas,Home Office,30.34,0.0,415.2,2016-03-11,Lost,660,2,1,1,1,Lost,High Risk,No,-30.34
+BT-11530,Bradley Talbott,Home Office,165.55,2270.7,2684.49,2017-09-30,Retained,92,5,3,2,3,Needs Attention,Low Risk,No,2105.15
+BT-11680,Brian Thompson,Consumer,959.28,101.36,3196.75,2017-12-10,Retained,21,7,5,3,4,High-Value,Active,Yes,-857.92
+BV-11245,Benjamin Venier,Corporate,438.7,340.22,1523.27,2017-01-30,Retained,335,5,1,2,2,Lost,Medium Risk,No,-98.48
+BW-11065,Barry Weirich,Consumer,0.0,324.74,385.52,2017-06-01,Returning,213,3,2,1,1,Lost,Medium Risk,No,324.74
+BW-11110,Bart Watters,Corporate,394.2,3818.53,4750.36,2017-08-31,Retained,122,8,2,3,5,At-Risk,Low Risk,No,3424.33
+BW-11200,Ben Wallace,Consumer,802.5,28.58,1738.41,2017-06-10,Retained,204,6,2,2,2,Lost,Medium Risk,Yes,-773.93
+CA-11965,Carol Adams,Corporate,1999.96,47.08,3789.72,2017-09-25,Retained,97,6,3,2,4,High-Value,Low Risk,Yes,-1952.88
+CA-12055,Cathy Armstrong,Home Office,1589.86,0.0,1679.72,2016-11-24,Lost,402,5,1,2,2,Lost,High Risk,No,-1589.86
+CA-12265,Christina Anderson,Consumer,107.83,1526.66,2648.29,2017-11-04,Retained,57,9,3,4,3,Loyal,Active,No,1418.83
+CA-12310,Christine Abelman,Corporate,376.64,590.08,1421.95,2017-12-17,Retained,14,4,5,1,2,Potential Loyalist,Active,No,213.44
+CA-12775,Cynthia Arntzen,Consumer,6.67,651.67,3041.57,2017-09-01,Retained,121,7,2,3,4,At-Risk,Low Risk,No,645.0
+CB-12025,Cassandra Brandow,Consumer,345.47,1047.58,6076.14,2017-11-13,Retained,48,10,4,4,5,High-Value,Active,No,702.11
+CB-12415,Christy Brittain,Consumer,1701.44,213.34,1949.2,2017-12-04,Retained,27,8,5,3,3,Potential Loyalist,Active,Yes,-1488.09
+CB-12535,Claudia Bergmann,Corporate,1687.13,853.27,4246.46,2017-06-16,Retained,198,8,2,3,4,At-Risk,Medium Risk,No,-833.86
+CC-12100,Chad Cunningham,Home Office,126.09,0.0,1770.94,2016-09-29,Lost,458,6,1,2,3,At-Risk,High Risk,No,-126.09
+CC-12145,Charles Crestani,Consumer,17.04,31.74,2471.65,2017-09-15,Retained,107,7,2,3,3,At-Risk,Low Risk,No,14.7
+CC-12220,Chris Cortes,Consumer,1295.34,1939.7,3913.42,2017-12-10,Retained,21,12,5,5,4,High-Value,Active,No,644.36
+CC-12370,Christopher Conant,Consumer,11901.18,227.89,12129.07,2017-11-17,Retained,44,5,4,2,5,High-Value,Active,Yes,-11673.3
+CC-12430,Chuck Clark,Home Office,1017.73,1580.55,2870.05,2017-12-30,Retained,1,10,5,4,4,High-Value,Active,No,562.82
+CC-12475,Cindy Chapman,Consumer,802.44,800.6,1659.44,2017-11-21,Retained,40,9,4,4,2,Loyal,Active,No,-1.83
+CC-12550,Clay Cheatham,Consumer,0.0,113.83,113.83,2017-12-03,New,28,3,4,1,1,Potential Loyalist,Active,No,113.83
+CC-12610,Corey Catlett,Corporate,260.68,265.41,2540.63,2017-11-26,Retained,35,7,4,3,3,Potential Loyalist,Active,No,4.72
+CC-12670,Craig Carreira,Consumer,411.63,1216.24,2269.7,2017-12-01,Retained,30,7,4,3,3,Potential Loyalist,Active,No,804.61
+CC-12685,Craig Carroll,Consumer,0.0,0.0,2854.12,2015-10-23,Inactive before 2016,800,4,1,1,4,At-Risk,High Risk,No,0.0
+CD-11920,Carlos Daly,Consumer,152.52,1572.63,2033.97,2017-11-20,Retained,41,5,4,2,3,Potential Loyalist,Active,No,1420.11
+CD-11980,Carol Darley,Consumer,24.78,614.98,639.77,2017-11-06,Retained,55,3,3,1,1,Needs Attention,Active,No,590.2
+CD-12280,Christina DeMoss,Consumer,0.0,1205.58,1205.58,2017-11-18,New,43,2,4,1,2,Potential Loyalist,Active,No,1205.58
+CD-12790,Cynthia Delaney,Home Office,1131.6,0.0,1860.73,2016-11-26,Lost,400,5,1,2,3,At-Risk,High Risk,No,-1131.6
+CG-12040,Catherine Glotzbach,Home Office,845.56,47.15,904.47,2017-11-11,Retained,50,6,4,2,1,Potential Loyalist,Active,Yes,-798.41
+CG-12520,Claire Gute,Consumer,993.9,18.16,1148.78,2017-01-26,Retained,339,3,1,1,2,Lost,Medium Risk,Yes,-975.74
+CH-12070,Cathy Hwang,Home Office,1127.98,0.0,1537.24,2016-02-08,Lost,692,3,1,1,2,Lost,High Risk,No,-1127.98
+CJ-11875,Carl Jackson,Corporate,16.52,0.0,16.52,2016-12-30,Lost,366,1,1,1,1,Lost,High Risk,No,-16.52
+CJ-12010,Caroline Jumper,Consumer,5441.58,5723.4,11164.97,2017-06-24,Retained,190,8,2,3,5,At-Risk,Medium Risk,No,281.82
+CK-12205,Chloris Kastensmidt,Consumer,1163.49,1578.62,3154.86,2017-11-21,Retained,40,13,4,5,4,High-Value,Active,No,415.13
+CK-12325,Christine Kargatis,Home Office,215.84,1456.43,2945.32,2017-09-01,Retained,121,5,2,2,4,At-Risk,Low Risk,No,1240.59
+CK-12595,Clytie Kelty,Consumer,802.43,872.56,2372.75,2017-11-17,Retained,44,11,4,5,3,Loyal,Active,No,70.13
+CK-12760,Cyma Kinney,Corporate,370.64,787.84,1582.11,2017-10-09,Retained,83,9,3,4,2,Loyal,Active,No,417.2
+CL-11890,Carl Ludwig,Consumer,16.74,1121.72,1262.01,2017-09-15,Retained,107,4,2,1,2,Lost,Low Risk,No,1104.98
+CL-12565,Clay Ludtke,Consumer,3786.56,1823.34,10880.55,2017-03-21,Retained,285,12,1,5,5,At-Risk,Medium Risk,Yes,-1963.23
+CL-12700,Craig Leslie,Home Office,1876.92,476.67,2353.59,2017-09-16,Retained,106,5,2,2,3,At-Risk,Low Risk,Yes,-1400.25
+CM-11815,Candace McMahon,Corporate,13.68,1589.9,1673.89,2017-08-21,Retained,132,6,2,2,2,Lost,Low Risk,No,1576.22
+CM-11935,Carlos Meador,Consumer,530.27,0.0,565.39,2016-01-22,Lost,709,2,1,1,1,Lost,High Risk,No,-530.27
+CM-12115,Chad McGuire,Consumer,0.0,1643.97,1661.61,2017-12-22,Returning,9,4,5,1,2,Potential Loyalist,Active,No,1643.97
+CM-12160,Charles McCrossin,Consumer,2101.68,431.63,2533.31,2017-12-04,Retained,27,6,5,2,3,Potential Loyalist,Active,Yes,-1670.05
+CM-12190,Charlotte Melton,Consumer,0.0,941.99,1475.14,2017-12-22,Returning,9,6,5,2,2,Potential Loyalist,Active,No,941.99
+CM-12235,Chris McAfee,Consumer,2305.71,0.0,2305.71,2016-12-10,Lost,386,5,1,2,3,At-Risk,High Risk,No,-2305.71
+CM-12385,Christopher Martinez,Consumer,0.0,2271.76,8954.02,2017-11-23,Returning,38,4,4,1,5,High-Value,Active,No,2271.76
+CM-12445,Chuck Magee,Consumer,257.53,0.0,287.99,2016-10-20,Lost,437,3,1,1,1,Lost,High Risk,No,-257.53
+CM-12655,Corinna Mitchell,Home Office,2318.24,2226.85,6339.56,2017-12-03,Retained,28,6,4,2,5,High-Value,Active,No,-91.39
+CM-12715,Craig Molinari,Corporate,0.0,0.0,3984.45,2015-03-01,Inactive before 2016,1036,4,1,1,4,At-Risk,High Risk,No,0.0
+CP-12085,Cathy Prescott,Corporate,243.96,4743.26,5402.25,2017-10-09,Retained,83,8,3,3,5,High-Value,Active,No,4499.29
+CP-12340,Christine Phan,Corporate,944.82,126.7,5888.28,2017-07-23,Retained,161,8,2,3,5,At-Risk,Low Risk,Yes,-818.12
+CR-12580,Clay Rozendal,Home Office,275.92,1872.93,2148.85,2017-11-03,Retained,58,4,3,1,3,Needs Attention,Active,No,1597.02
+CR-12625,Corey Roper,Home Office,121.78,0.0,475.9,2016-09-16,Lost,471,3,1,1,1,Lost,High Risk,No,-121.78
+CR-12730,Craig Reiter,Consumer,274.28,904.9,1600.55,2017-10-13,Retained,79,4,3,1,2,Needs Attention,Active,No,630.62
+CR-12820,Cyra Reiten,Home Office,0.0,1384.75,1397.87,2017-10-06,Returning,86,3,3,1,2,Needs Attention,Active,No,1384.75
+CS-11845,Cari Sayre,Corporate,0.0,1235.5,1278.95,2017-09-30,Returning,92,5,3,2,2,Needs Attention,Low Risk,No,1235.5
+CS-11860,Cari Schnelling,Consumer,0.0,46.64,537.63,2017-07-21,Returning,163,6,2,2,1,Lost,Low Risk,No,46.64
+CS-11950,Carlos Soltero,Consumer,1036.83,561.54,3036.55,2017-12-05,Retained,26,11,5,5,4,High-Value,Active,No,-475.29
+CS-12130,Chad Sievert,Consumer,124.06,0.0,884.64,2016-08-28,Lost,490,4,1,1,1,Lost,High Risk,No,-124.06
+CS-12175,Charles Sheldon,Corporate,89.11,559.14,844.46,2017-05-12,Retained,233,5,1,2,1,Lost,Medium Risk,No,470.03
+CS-12250,Chris Selesnick,Corporate,60.28,580.71,2754.22,2017-12-04,Retained,27,12,5,5,4,High-Value,Active,No,520.43
+CS-12355,Christine Sundaresam,Consumer,39.68,1569.46,3202.16,2017-12-24,Retained,7,11,5,5,4,High-Value,Active,No,1529.78
+CS-12400,Christopher Schild,Home Office,773.11,2298.29,3651.86,2017-12-28,Retained,3,9,5,4,4,High-Value,Active,No,1525.18
+CS-12460,Chuck Sachs,Consumer,0.0,550.64,550.64,2017-12-03,New,28,2,4,1,1,Potential Loyalist,Active,No,550.64
+CS-12490,Cindy Schnelling,Corporate,687.79,0.0,1077.23,2016-11-01,Lost,425,4,1,1,2,Lost,High Risk,No,-687.79
+CS-12505,Cindy Stewart,Consumer,5464.68,168.1,5690.05,2017-11-02,Retained,59,6,3,2,5,High-Value,Active,Yes,-5296.58
+CT-11995,Carol Triggs,Consumer,739.28,599.42,3241.9,2017-09-25,Retained,97,8,3,3,4,High-Value,Low Risk,No,-139.86
+CV-12295,Christina VanderZanden,Consumer,147.26,1252.55,2830.63,2017-04-20,Retained,255,5,1,2,4,At-Risk,Medium Risk,No,1105.29
+CV-12805,Cynthia Voltz,Corporate,1035.67,1334.64,2370.31,2017-12-25,Retained,6,9,5,4,3,Loyal,Active,No,298.97
+CW-11905,Carl Weiss,Home Office,50.77,892.26,1136.59,2017-12-08,Retained,23,6,5,2,2,Potential Loyalist,Active,No,841.49
+CY-12745,Craig Yedwab,Corporate,162.41,1432.52,2900.03,2017-10-31,Retained,61,8,3,3,4,High-Value,Active,No,1270.12
+Co-12640,Corey-Lock,Consumer,191.88,0.0,1300.08,2016-06-29,Lost,550,5,1,2,2,Lost,High Risk,No,-191.88
+DA-13450,Dianna Arnett,Home Office,0.0,77.76,156.76,2017-01-12,Returning,353,4,1,1,1,Lost,Medium Risk,No,77.76
+DB-12910,Daniel Byrd,Home Office,1049.72,1111.51,2171.6,2017-12-09,Retained,22,8,5,3,3,Potential Loyalist,Active,No,61.78
+DB-12970,Darren Budd,Corporate,1433.59,832.96,2839.23,2017-05-03,Retained,242,5,1,2,4,At-Risk,Medium Risk,No,-600.63
+DB-13060,Dave Brooks,Consumer,1586.1,1161.29,4531.65,2017-12-14,Retained,17,7,5,3,5,High-Value,Active,No,-424.81
+DB-13120,David Bremer,Corporate,0.0,771.54,2973.09,2017-11-12,Returning,49,7,4,3,4,High-Value,Active,No,771.54
+DB-13210,Dean Braden,Consumer,1378.84,791.67,2332.58,2017-12-21,Retained,10,10,5,4,3,Loyal,Active,No,-587.16
+DB-13270,Deborah Brumfield,Home Office,3223.0,1285.89,4655.9,2017-11-07,Retained,54,8,4,3,5,High-Value,Active,Yes,-1937.12
+DB-13360,Dennis Bolton,Home Office,485.83,386.14,1081.47,2017-04-10,Retained,265,5,1,2,2,Lost,Medium Risk,No,-99.69
+DB-13405,Denny Blanton,Consumer,0.0,1023.08,1711.69,2017-06-26,Returning,188,4,2,1,2,Lost,Medium Risk,No,1023.08
+DB-13555,Dorothy Badders,Corporate,0.0,3060.92,3908.8,2017-09-14,Returning,108,7,2,3,4,At-Risk,Low Risk,No,3060.92
+DB-13615,Doug Bickford,Consumer,774.15,192.62,1989.05,2017-11-27,Retained,34,7,4,3,3,Potential Loyalist,Active,Yes,-581.53
+DB-13660,Duane Benoit,Consumer,156.51,922.24,1155.2,2017-12-18,Retained,13,7,5,3,2,Potential Loyalist,Active,No,765.73
+DC-12850,Dan Campbell,Consumer,320.13,2493.89,3336.17,2017-11-23,Retained,38,9,4,4,4,High-Value,Active,No,2173.76
+DC-13285,Debra Catini,Consumer,41.86,390.05,1174.62,2017-12-07,Retained,24,5,5,2,2,Potential Loyalist,Active,No,348.19
+DD-13570,Dorothy Dickinson,Consumer,4.31,137.98,269.54,2017-11-19,Retained,42,6,4,2,1,Potential Loyalist,Active,No,133.67
+DE-13255,Deanra Eno,Home Office,94.45,0.0,2550.87,2016-01-11,Lost,720,5,1,2,3,At-Risk,High Risk,No,-94.45
+DF-13135,David Flashing,Consumer,2067.8,0.0,2390.53,2016-01-30,Lost,701,3,1,1,3,At-Risk,High Risk,No,-2067.8
+DG-13300,Deirdre Greer,Corporate,19.44,2059.85,3195.82,2017-11-28,Retained,33,5,4,2,4,High-Value,Active,No,2040.41
+DH-13075,Dave Hallsten,Corporate,8.71,1435.96,4932.87,2017-03-28,Retained,278,6,1,2,5,At-Risk,Medium Risk,No,1427.25
+DH-13675,Duane Huffman,Home Office,0.0,0.0,1043.1,2015-11-15,Inactive before 2016,777,4,1,1,2,Lost,High Risk,No,0.0
+DJ-13420,Denny Joy,Corporate,1454.9,0.0,2012.52,2016-04-02,Lost,638,4,1,1,3,At-Risk,High Risk,No,-1454.9
+DJ-13510,Don Jones,Corporate,1603.14,413.76,2501.69,2017-11-12,Retained,49,8,4,3,3,Potential Loyalist,Active,Yes,-1189.37
+DJ-13630,Doug Jacobs,Consumer,147.91,2888.52,3356.4,2017-12-18,Retained,13,3,5,1,4,High-Value,Active,No,2740.61
+DK-12835,Damala Kotsonis,Corporate,565.49,1669.73,3256.48,2017-12-09,Retained,22,12,5,5,4,High-Value,Active,No,1104.24
+DK-12895,Dana Kaydos,Consumer,0.0,1621.55,4282.18,2017-11-15,Returning,46,5,4,2,4,High-Value,Active,No,1621.55
+DK-12985,Darren Koutras,Consumer,0.0,326.48,1687.04,2017-12-23,Returning,8,5,5,2,2,Potential Loyalist,Active,No,326.48
+DK-13090,Dave Kipp,Consumer,573.74,1258.45,2650.56,2017-11-18,Retained,43,7,4,3,3,Potential Loyalist,Active,No,684.7
+DK-13150,David Kendrick,Corporate,0.0,364.27,797.83,2017-12-20,Returning,11,2,5,1,1,Potential Loyalist,Active,No,364.27
+DK-13225,Dean Katz,Corporate,2723.55,1309.24,4802.39,2017-12-20,Retained,11,9,5,4,5,High-Value,Active,Yes,-1414.31
+DK-13375,Dennis Kane,Consumer,1793.8,520.41,3318.49,2017-12-11,Retained,20,8,5,3,4,High-Value,Active,Yes,-1273.39
+DL-12865,Dan Lawera,Consumer,1417.02,18.29,1503.11,2017-09-21,Retained,101,8,3,3,2,Needs Attention,Low Risk,Yes,-1398.73
+DL-12925,Daniel Lacy,Consumer,0.0,75.9,3272.2,2017-11-03,Returning,58,6,3,2,4,High-Value,Active,No,75.9
+DL-13315,Delfina Latchford,Consumer,573.6,521.53,1458.26,2017-12-08,Retained,23,8,5,3,2,Potential Loyalist,Active,No,-52.07
+DL-13330,Denise Leinenbach,Consumer,12.42,41.37,585.02,2017-11-03,Retained,58,4,3,1,1,Needs Attention,Active,No,28.95
+DL-13495,Dionis Lloyd,Corporate,1159.9,2123.84,3539.32,2017-10-15,Retained,77,8,3,3,4,High-Value,Active,No,963.94
+DM-12955,Dario Medina,Corporate,111.21,81.57,1322.03,2017-09-07,Retained,115,7,2,3,2,At-Risk,Low Risk,No,-29.64
+DM-13015,Darrin Martin,Consumer,534.08,1506.11,6345.1,2017-11-03,Retained,58,7,3,3,5,High-Value,Active,No,972.03
+DM-13345,Denise Monton,Corporate,942.24,2990.83,4074.47,2017-12-08,Retained,23,8,5,3,4,High-Value,Active,No,2048.59
+DM-13525,Don Miller,Corporate,52.1,0.0,1376.79,2016-09-05,Lost,482,3,1,1,2,Lost,High Risk,No,-52.1
+DN-13690,Duane Noonan,Consumer,915.14,477.3,2139.79,2017-05-27,Retained,218,7,2,3,3,At-Risk,Medium Risk,No,-437.84
+DO-13435,Denny Ordway,Consumer,17.34,529.87,1300.03,2017-08-19,Retained,134,9,2,4,2,At-Risk,Low Risk,No,512.53
+DO-13645,Doug O'Connell,Consumer,0.0,1190.68,1267.32,2017-12-04,Returning,27,7,5,3,2,Potential Loyalist,Active,No,1190.68
+DP-13000,Darren Powers,Consumer,45.39,242.52,1050.64,2017-08-26,Retained,127,9,2,4,2,At-Risk,Low Risk,No,197.13
+DP-13105,Dave Poirier,Corporate,1913.09,251.8,2215.0,2017-12-24,Retained,7,8,5,3,3,Potential Loyalist,Active,Yes,-1661.29
+DP-13165,David Philippe,Consumer,0.0,0.0,1058.62,2015-10-10,Inactive before 2016,813,2,1,1,2,Lost,High Risk,No,0.0
+DP-13390,Dennis Pardue,Home Office,4701.73,37.34,5480.72,2017-01-06,Retained,359,9,1,4,5,At-Risk,Medium Risk,Yes,-4664.39
+DR-12880,Dan Reichenbach,Corporate,700.28,4131.52,6528.03,2017-12-27,Retained,4,9,5,4,5,High-Value,Active,No,3431.24
+DR-12940,Daniel Raglin,Home Office,5791.59,489.03,8350.87,2017-11-10,Retained,51,8,4,3,5,High-Value,Active,Yes,-5302.56
+DS-13030,Darrin Sayre,Home Office,0.0,1590.12,1762.21,2017-09-28,Returning,94,4,3,1,3,Needs Attention,Low Risk,No,1590.12
+DS-13180,David Smith,Corporate,1049.01,224.44,2881.81,2017-12-07,Retained,24,9,5,4,4,High-Value,Active,Yes,-824.58
+DV-13045,Darrin Van Huff,Corporate,37.6,1081.88,1119.48,2017-12-11,Retained,20,5,5,2,2,Potential Loyalist,Active,No,1044.28
+DV-13465,Dianna Vittorini,Consumer,276.78,1143.23,3341.59,2017-12-01,Retained,30,6,4,2,4,High-Value,Active,No,866.45
+DW-13195,David Wiener,Corporate,448.42,204.4,1080.75,2017-10-22,Retained,70,6,3,2,2,Needs Attention,Active,Yes,-244.01
+DW-13480,Dianna Wilson,Home Office,927.69,598.31,5271.63,2017-05-27,Retained,218,5,2,2,5,At-Risk,Medium Risk,No,-329.38
+DW-13540,Don Weiss,Consumer,104.23,239.85,344.08,2017-09-23,Retained,99,5,3,2,1,Needs Attention,Low Risk,No,135.62
+DW-13585,Dorothy Wardle,Corporate,192.93,487.93,1204.85,2017-05-02,Retained,243,7,1,3,2,At-Risk,Medium Risk,No,295.0
+Dl-13600,Dorris liebe,Corporate,658.75,16.7,755.6,2017-09-02,Retained,120,5,2,2,1,Lost,Low Risk,Yes,-642.05
+Dp-13240,Dean percer,Home Office,311.97,4032.76,7198.76,2017-10-07,Retained,85,11,3,5,5,High-Value,Active,No,3720.79
+EA-14035,Erin Ashbrook,Corporate,1520.05,64.6,2846.7,2017-07-31,Retained,153,13,2,5,4,At-Risk,Low Risk,Yes,-1455.46
+EB-13705,Ed Braxton,Corporate,1314.56,1007.16,3644.98,2017-11-12,Retained,49,9,4,4,4,High-Value,Active,No,-307.4
+EB-13750,Edward Becker,Corporate,748.48,919.22,3236.31,2017-11-25,Retained,36,10,4,4,4,High-Value,Active,No,170.74
+EB-13840,Ellis Ballard,Corporate,212.88,643.52,4358.13,2017-10-01,Retained,91,5,3,2,5,High-Value,Low Risk,No,430.64
+EB-13870,Emily Burns,Consumer,639.97,475.03,2767.22,2017-09-21,Retained,101,10,3,4,4,High-Value,Low Risk,No,-164.95
+EB-13930,Eric Barreto,Consumer,218.96,526.34,944.6,2017-07-22,Retained,162,5,2,2,1,Lost,Low Risk,No,307.38
+EB-13975,Erica Bern,Corporate,1608.63,34.62,1643.26,2017-12-30,Retained,1,4,5,1,2,Potential Loyalist,Active,Yes,-1574.01
+EB-14110,Eugene Barchas,Consumer,2001.42,258.53,3071.13,2017-09-08,Retained,114,6,2,2,4,At-Risk,Low Risk,Yes,-1742.89
+EB-14170,Evan Bailliet,Consumer,11.84,10.82,1186.33,2017-10-09,Retained,83,6,3,2,2,Needs Attention,Active,No,-1.02
+EC-14050,Erin Creighton,Consumer,299.07,157.36,461.91,2017-11-07,Retained,54,5,4,2,1,Potential Loyalist,Active,No,-141.71
+ED-13885,Emily Ducich,Home Office,516.92,201.32,3484.92,2017-08-17,Retained,136,8,2,3,4,At-Risk,Low Risk,Yes,-315.6
+EG-13900,Emily Grady,Consumer,1165.33,468.97,1832.02,2017-12-08,Retained,23,5,5,2,3,Potential Loyalist,Active,Yes,-696.36
+EH-13765,Edward Hooks,Corporate,7937.51,1381.48,10310.88,2017-08-17,Retained,136,12,2,5,5,At-Risk,Low Risk,Yes,-6556.04
+EH-13945,Eric Hoffmann,Consumer,477.64,94.38,684.17,2017-05-27,Retained,218,8,2,3,1,At-Risk,Medium Risk,Yes,-383.26
+EH-13990,Erica Hackney,Consumer,479.19,0.0,825.95,2016-11-20,Lost,406,6,1,2,1,Lost,High Risk,No,-479.19
+EH-14005,Erica Hernandez,Home Office,29.47,619.72,1219.53,2017-12-28,Retained,3,7,5,3,2,Potential Loyalist,Active,No,590.25
+EH-14125,Eugene Hildebrand,Home Office,1135.39,720.25,3082.65,2017-07-31,Retained,153,10,2,4,4,At-Risk,Low Risk,No,-415.14
+EH-14185,Evan Henry,Consumer,661.01,20.54,923.88,2017-09-16,Retained,106,6,2,2,1,Lost,Low Risk,Yes,-640.46
+EJ-13720,Ed Jacobs,Consumer,0.0,1219.79,2162.17,2017-03-03,Returning,303,4,1,1,3,At-Risk,Medium Risk,No,1219.79
+EJ-14155,Eva Jacobs,Consumer,1517.05,513.29,2656.69,2017-11-03,Retained,58,5,3,2,3,Needs Attention,Active,Yes,-1003.76
+EK-13795,Eileen Kiefer,Home Office,0.0,23.36,1303.48,2017-11-16,Returning,45,4,4,1,2,Potential Loyalist,Active,No,23.36
+EL-13735,Ed Ludwig,Home Office,86.62,37.66,124.28,2017-10-14,Retained,78,2,3,1,1,Needs Attention,Active,Yes,-48.96
+EM-13810,Eleni McCrary,Corporate,159.98,40.29,2567.01,2017-08-20,Retained,133,5,2,2,3,At-Risk,Low Risk,Yes,-119.69
+EM-13825,Elizabeth Moffitt,Corporate,30.42,1760.01,2339.6,2017-11-05,Retained,56,8,3,3,3,Needs Attention,Active,No,1729.59
+EM-13960,Eric Murdock,Consumer,0.0,186.54,933.7,2017-08-01,Returning,152,5,2,2,1,Lost,Low Risk,No,186.54
+EM-14065,Erin Mull,Consumer,21.5,41.55,228.99,2017-11-13,Retained,48,4,4,1,1,Potential Loyalist,Active,No,20.04
+EM-14095,Eudokia Martin,Corporate,90.4,65.12,1041.04,2017-09-08,Retained,114,4,2,1,2,Lost,Low Risk,No,-25.28
+EM-14140,Eugene Moren,Home Office,2802.72,972.08,4588.44,2017-11-12,Retained,49,6,4,2,5,High-Value,Active,Yes,-1830.64
+EM-14200,Evan Minnotte,Home Office,0.0,355.13,366.82,2017-07-25,Returning,159,3,2,1,1,Lost,Low Risk,No,355.13
+EN-13780,Edward Nazzal,Consumer,1646.39,23.83,2199.37,2017-03-18,Retained,288,4,1,1,3,At-Risk,Medium Risk,Yes,-1622.56
+EP-13915,Emily Phan,Consumer,2518.15,1603.48,5478.06,2017-12-18,Retained,13,17,5,5,5,High-Value,Active,No,-914.68
+ER-13855,Elpida Rittenbach,Corporate,1184.8,0.0,1245.79,2016-11-04,Lost,422,3,1,1,2,Lost,High Risk,No,-1184.8
+ES-14020,Erica Smith,Consumer,239.97,3121.35,3510.46,2017-11-20,Retained,41,5,4,2,4,High-Value,Active,No,2881.38
+ES-14080,Erin Smith,Corporate,1749.63,1710.25,4657.92,2017-12-02,Retained,29,9,4,4,5,High-Value,Active,No,-39.38
+FA-14230,Frank Atkinson,Corporate,574.06,1365.48,2984.05,2017-09-24,Retained,98,7,3,3,4,High-Value,Low Risk,No,791.42
+FC-14245,Frank Carlisle,Home Office,2377.56,920.62,3418.74,2017-10-21,Retained,71,7,3,3,4,High-Value,Active,Yes,-1456.94
+FC-14335,Fred Chung,Corporate,1356.58,2017.08,3889.37,2017-06-29,Retained,185,7,2,3,4,At-Risk,Medium Risk,No,660.51
+FG-14260,Frank Gastineau,Home Office,0.0,637.02,1383.14,2017-11-26,Returning,35,7,4,3,2,Potential Loyalist,Active,No,637.02
+FH-14275,Frank Hawley,Corporate,392.07,2638.86,4256.27,2017-11-23,Retained,38,10,4,4,4,High-Value,Active,No,2246.79
+FH-14350,Fred Harton,Consumer,0.0,1104.04,2271.28,2017-06-01,Returning,213,4,2,1,3,At-Risk,Medium Risk,No,1104.04
+FH-14365,Fred Hopkins,Corporate,23.04,481.12,6987.2,2017-12-25,Retained,6,8,5,3,5,High-Value,Active,No,458.08
+FM-14215,Filia McAdams,Corporate,406.09,1253.4,2456.64,2017-12-23,Retained,8,10,5,4,3,Loyal,Active,No,847.31
+FM-14290,Frank Merwin,Home Office,1561.47,1986.19,3736.2,2017-11-24,Retained,37,9,4,4,4,High-Value,Active,No,424.72
+FM-14380,Fred McMath,Consumer,1094.68,228.47,2523.27,2017-08-07,Retained,146,9,2,4,3,At-Risk,Low Risk,Yes,-866.21
+FO-14305,Frank Olsen,Consumer,74.05,406.42,2678.44,2017-11-22,Retained,39,10,4,4,3,Loyal,Active,No,332.37
+FP-14320,Frank Preis,Consumer,1483.87,382.26,4046.75,2017-12-07,Retained,24,8,5,3,4,High-Value,Active,Yes,-1101.62
+FW-14395,Fred Wasserman,Corporate,43.6,16.59,79.75,2017-01-02,Retained,363,3,1,1,1,Lost,Medium Risk,Yes,-27.01
+GA-14515,George Ashbrook,Consumer,675.41,624.2,3919.78,2017-08-03,Retained,150,8,2,3,4,At-Risk,Low Risk,No,-51.2
+GA-14725,Guy Armstrong,Consumer,0.0,593.56,1398.38,2017-12-25,Returning,6,11,5,5,2,Loyal,Active,No,593.56
+GB-14530,George Bell,Corporate,845.73,174.91,1568.44,2017-10-29,Retained,63,11,3,5,2,Loyal,Active,Yes,-670.82
+GB-14575,Giulietta Baptist,Consumer,196.02,824.28,4716.29,2017-12-17,Retained,14,5,5,2,5,High-Value,Active,No,628.26
+GD-14590,Giulietta Dortch,Corporate,737.39,1103.36,1888.07,2017-12-25,Retained,6,4,5,1,3,Potential Loyalist,Active,No,365.96
+GG-14650,Greg Guthrie,Corporate,219.81,838.46,2224.0,2017-11-17,Retained,44,9,4,4,3,Loyal,Active,No,618.64
+GH-14410,Gary Hansen,Home Office,107.45,2394.41,2819.47,2017-10-16,Retained,76,9,3,4,4,High-Value,Active,No,2286.96
+GH-14425,Gary Hwang,Consumer,0.0,111.79,4172.85,2017-11-10,Returning,51,4,4,1,4,High-Value,Active,No,111.79
+GH-14485,Gene Hale,Corporate,1288.46,0.0,1361.24,2016-12-08,Lost,388,2,1,1,2,Lost,High Risk,No,-1288.46
+GH-14665,Greg Hansen,Consumer,0.0,106.02,146.94,2017-12-28,Returning,3,2,5,1,1,Potential Loyalist,Active,No,106.02
+GK-14620,Grace Kelly,Corporate,5021.03,9.86,6497.27,2017-09-09,Retained,113,9,2,4,5,At-Risk,Low Risk,Yes,-5011.18
+GM-14440,Gary McGarr,Consumer,772.68,601.69,3582.82,2017-10-08,Retained,84,7,3,3,4,High-Value,Active,No,-170.99
+GM-14455,Gary Mitchum,Home Office,782.94,1360.16,3078.62,2017-12-14,Retained,17,6,5,2,4,High-Value,Active,No,577.21
+GM-14500,Gene McClure,Consumer,63.57,375.94,1255.68,2017-09-15,Retained,107,10,2,4,2,At-Risk,Low Risk,No,312.37
+GM-14680,Greg Matthias,Consumer,1031.99,285.58,3163.63,2017-07-31,Retained,153,6,2,2,4,At-Risk,Low Risk,Yes,-746.41
+GM-14695,Greg Maxwell,Corporate,475.69,1322.35,6049.97,2017-09-04,Retained,118,3,2,1,5,At-Risk,Low Risk,No,846.66
+GP-14740,Guy Phonely,Corporate,0.0,0.0,236.53,2015-11-26,Inactive before 2016,766,2,1,1,1,Lost,High Risk,No,0.0
+GR-14560,Georgia Rosenberg,Corporate,0.0,0.0,1284.38,2014-11-21,Inactive before 2016,1136,2,1,1,2,Lost,High Risk,No,0.0
+GT-14635,Grant Thornton,Corporate,0.0,8167.42,9351.21,2017-11-04,Returning,57,3,3,1,5,High-Value,Active,No,8167.42
+GT-14710,Greg Tran,Consumer,1561.3,1196.85,11820.12,2017-11-24,Retained,37,11,4,5,5,High-Value,Active,No,-364.45
+GT-14755,Guy Thornton,Consumer,16.92,112.91,226.44,2017-11-26,Retained,35,4,4,1,1,Potential Loyalist,Active,No,95.99
+GW-14605,Giulietta Weimer,Consumer,435.55,721.75,2189.02,2017-12-02,Retained,29,7,4,3,3,Potential Loyalist,Active,No,286.19
+GZ-14470,Gary Zandusky,Consumer,2097.27,582.19,4355.15,2017-12-23,Retained,8,9,5,4,5,High-Value,Active,Yes,-1515.08
+GZ-14545,George Zrebassa,Corporate,0.0,2408.36,2454.62,2017-07-26,Returning,158,4,2,1,3,At-Risk,Low Risk,No,2408.36
+HA-14905,Helen Abelman,Consumer,393.25,879.26,2163.3,2017-10-22,Retained,70,7,3,3,3,Needs Attention,Active,No,486.01
+HA-14920,Helen Andreada,Consumer,1007.48,45.27,2584.16,2017-12-10,Retained,21,8,5,3,3,Potential Loyalist,Active,Yes,-962.21
+HD-14785,Harold Dahlen,Home Office,0.0,0.0,251.36,2015-11-22,Inactive before 2016,770,3,1,1,1,Lost,High Risk,No,0.0
+HE-14800,Harold Engle,Corporate,284.58,598.95,883.53,2017-12-18,Retained,13,4,5,1,1,Potential Loyalist,Active,No,314.37
+HF-14995,Herbert Flentye,Consumer,1812.73,43.85,2533.16,2017-12-09,Retained,22,7,5,3,3,Potential Loyalist,Active,Yes,-1768.88
+HG-14845,Harry Greene,Consumer,0.0,713.32,785.63,2017-11-06,Returning,55,5,3,2,1,Needs Attention,Active,No,713.32
+HG-14965,Henry Goldwyn,Corporate,873.06,2184.76,3247.64,2017-12-07,Retained,24,12,5,5,4,High-Value,Active,No,1311.7
+HG-15025,Hunter Glantz,Consumer,197.18,372.06,3690.28,2017-12-24,Retained,7,7,5,3,4,High-Value,Active,No,174.88
+HH-15010,Hilary Holden,Corporate,0.0,95.39,218.67,2017-10-19,Returning,73,2,3,1,1,Needs Attention,Active,No,95.39
+HJ-14875,Heather Jas,Home Office,218.46,53.72,358.1,2017-08-26,Retained,127,5,2,2,1,Lost,Low Risk,Yes,-164.74
+HK-14890,Heather Kirkland,Corporate,107.21,2827.74,4877.78,2017-08-01,Retained,152,8,2,3,5,At-Risk,Low Risk,No,2720.52
+HL-15040,Hunter Lopez,Consumer,456.56,10522.55,12873.3,2017-11-17,Retained,44,6,4,2,5,High-Value,Active,No,10065.99
+HM-14860,Harry Marie,Corporate,1598.64,558.43,8236.76,2017-12-28,Retained,3,10,5,4,5,High-Value,Active,Yes,-1040.21
+HM-14980,Henry MacAllister,Consumer,4.62,162.32,736.28,2017-04-27,Retained,248,4,1,1,1,Lost,Medium Risk,No,157.71
+HP-14815,Harold Pawlan,Home Office,0.0,1412.29,1990.31,2017-11-30,Returning,31,7,4,3,3,Potential Loyalist,Active,No,1412.29
+HR-14770,Hallie Redmond,Home Office,0.0,605.95,1299.29,2017-12-17,Returning,14,5,5,2,2,Potential Loyalist,Active,No,605.95
+HR-14830,Harold Ryan,Corporate,0.0,3124.81,5248.79,2017-07-24,Returning,160,7,2,3,5,At-Risk,Low Risk,No,3124.81
+HW-14935,Helen Wasserman,Corporate,1091.58,8166.35,9300.25,2017-09-04,Retained,118,8,2,3,5,At-Risk,Low Risk,No,7074.77
+HZ-14950,Henia Zydlo,Consumer,21.88,864.64,886.52,2017-11-25,Retained,36,5,4,2,1,Potential Loyalist,Active,No,842.76
+IG-15085,Ivan Gibson,Consumer,111.96,199.17,744.57,2017-10-20,Retained,72,4,3,1,1,Needs Attention,Active,No,87.21
+IL-15100,Ivan Liston,Consumer,181.42,1645.87,5040.74,2017-08-10,Retained,143,7,2,3,5,At-Risk,Low Risk,No,1464.45
+IM-15055,Ionia McGrath,Consumer,2832.55,0.0,2872.63,2016-11-16,Lost,410,3,1,1,4,At-Risk,High Risk,No,-2832.55
+IM-15070,Irene Maddox,Consumer,1108.98,0.0,4930.47,2016-12-05,Lost,391,7,1,3,5,At-Risk,High Risk,No,-1108.98
+JA-15970,Joseph Airdo,Consumer,477.5,5054.21,6491.03,2017-09-29,Retained,93,8,3,3,5,High-Value,Low Risk,No,4576.71
+JB-15400,Jennifer Braxton,Corporate,417.41,854.4,1791.6,2017-12-23,Retained,8,10,5,4,3,Loyal,Active,No,436.99
+JB-15925,Joni Blumstein,Consumer,0.0,0.0,900.55,2015-12-24,Inactive before 2016,738,3,1,1,1,Lost,High Risk,No,0.0
+JB-16000,Joy Bell-,Consumer,48.47,595.65,644.12,2017-11-17,Retained,44,7,4,3,1,Potential Loyalist,Active,No,547.19
+JB-16045,Julia Barnett,Home Office,1824.78,27.46,2518.11,2017-12-23,Retained,8,5,5,2,3,Potential Loyalist,Active,Yes,-1797.32
+JC-15340,Jasper Cacioppo,Consumer,19.4,47.94,71.26,2017-09-07,Retained,115,4,2,1,1,Lost,Low Risk,No,28.54
+JC-15385,Jenna Caffey,Consumer,0.0,1058.11,1058.11,2017-07-08,New,176,1,2,1,2,Lost,Low Risk,No,1058.11
+JC-15775,John Castell,Consumer,705.54,1622.04,2772.06,2017-07-25,Retained,159,9,2,4,4,At-Risk,Low Risk,No,916.49
+JC-16105,Julie Creighton,Corporate,0.0,155.31,858.58,2017-11-03,Returning,58,5,3,2,1,Needs Attention,Active,No,155.31
+JD-15790,John Dryer,Consumer,227.96,50.78,2152.35,2017-09-04,Retained,118,5,2,2,3,At-Risk,Low Risk,Yes,-177.18
+JD-15895,Jonathan Doherty,Corporate,6181.11,0.0,7610.86,2016-12-01,Lost,395,11,1,5,5,At-Risk,High Risk,No,-6181.11
+JD-16015,Joy Daniels,Consumer,0.0,229.25,385.43,2017-09-09,Returning,113,6,2,2,1,Lost,Low Risk,No,229.25
+JD-16060,Julia Dunbar,Consumer,0.0,375.71,695.44,2017-03-05,Returning,301,3,1,1,1,Lost,Medium Risk,No,375.71
+JD-16150,Justin Deggeller,Corporate,1167.65,4508.0,8828.03,2017-11-19,Retained,42,8,4,3,5,High-Value,Active,No,3340.35
+JE-15475,Jeremy Ellison,Consumer,985.67,201.26,1388.68,2017-06-20,Retained,194,6,2,2,2,Lost,Medium Risk,Yes,-784.41
+JE-15610,Jim Epp,Corporate,222.38,4074.03,7754.98,2017-11-12,Retained,49,7,4,3,5,High-Value,Active,No,3851.64
+JE-15715,Joe Elijah,Consumer,7587.97,836.02,8697.84,2017-11-14,Retained,47,10,4,4,5,High-Value,Active,Yes,-6751.96
+JE-15745,Joel Eaton,Consumer,568.87,1823.37,6760.82,2017-11-09,Retained,52,13,4,5,5,High-Value,Active,No,1254.5
+JE-16165,Justin Ellison,Corporate,2657.81,39.44,2697.25,2017-12-10,Retained,21,3,5,1,3,Potential Loyalist,Active,Yes,-2618.37
+JF-15190,Jamie Frazer,Consumer,505.37,1372.06,2279.59,2017-10-26,Retained,66,7,3,3,3,Needs Attention,Active,No,866.69
+JF-15295,Jason Fortune-,Consumer,262.1,412.75,955.12,2017-05-19,Retained,226,5,1,2,1,Lost,Medium Risk,No,150.66
+JF-15355,Jay Fein,Consumer,85.5,379.56,1911.84,2017-09-16,Retained,106,6,2,2,3,At-Risk,Low Risk,No,294.06
+JF-15415,Jennifer Ferguson,Consumer,0.0,1954.73,2371.45,2017-12-28,Returning,3,6,5,2,3,Potential Loyalist,Active,No,1954.73
+JF-15490,Jeremy Farry,Consumer,32.19,224.98,1082.92,2017-08-31,Retained,122,11,2,5,2,At-Risk,Low Risk,No,192.79
+JF-15565,Jill Fjeld,Consumer,2198.83,831.37,4198.33,2017-11-06,Retained,55,8,3,3,4,High-Value,Active,Yes,-1367.46
+JG-15115,Jack Garza,Consumer,0.0,0.0,2358.68,2015-12-03,Inactive before 2016,759,3,1,1,3,At-Risk,High Risk,No,0.0
+JG-15160,James Galang,Consumer,762.03,1608.31,6366.39,2017-12-29,Retained,2,11,5,5,5,High-Value,Active,No,846.28
+JG-15310,Jason Gross,Corporate,969.97,1270.61,2240.58,2017-12-28,Retained,3,6,5,2,3,Potential Loyalist,Active,No,300.63
+JG-15805,John Grady,Corporate,718.95,538.02,1507.02,2017-05-21,Retained,224,6,2,2,2,Lost,Medium Risk,No,-180.93
+JH-15430,Jennifer Halladay,Consumer,0.0,253.61,309.28,2017-12-25,Returning,6,4,5,1,1,Potential Loyalist,Active,No,253.61
+JH-15820,John Huston,Consumer,0.0,422.89,528.91,2017-07-09,Returning,175,6,2,2,1,Lost,Low Risk,No,422.89
+JH-15910,Jonathan Howell,Consumer,424.29,279.35,959.48,2017-11-19,Retained,42,7,4,3,1,Potential Loyalist,Active,No,-144.94
+JH-15985,Joseph Holt,Consumer,165.37,376.1,7955.0,2017-12-01,Retained,30,6,4,2,5,High-Value,Active,No,210.73
+JH-16180,Justin Hirsh,Consumer,1083.1,0.0,2256.39,2016-11-21,Lost,405,4,1,1,3,At-Risk,High Risk,No,-1083.1
+JJ-15445,Jennifer Jackson,Consumer,63.95,0.0,709.18,2016-09-03,Lost,484,5,1,2,1,Lost,High Risk,No,-63.95
+JJ-15760,Joel Jenkins,Home Office,0.0,0.0,195.0,2015-12-08,Inactive before 2016,754,2,1,1,1,Lost,High Risk,No,0.0
+JK-15205,Jamie Kunitz,Consumer,36.36,1993.77,4427.14,2017-10-30,Retained,62,5,3,2,5,High-Value,Active,No,1957.41
+JK-15325,Jason Klamczynski,Corporate,23.36,90.86,383.81,2017-03-18,Retained,288,3,1,1,1,Lost,Medium Risk,No,67.5
+JK-15370,Jay Kimmel,Consumer,646.53,429.25,2709.63,2017-11-16,Retained,45,8,4,3,3,Potential Loyalist,Active,No,-217.28
+JK-15625,Jim Karlsson,Consumer,0.0,911.82,3760.03,2017-10-30,Returning,62,7,3,3,4,High-Value,Active,No,911.82
+JK-15640,Jim Kriz,Home Office,0.0,4150.97,4760.43,2017-07-03,Returning,181,9,2,4,5,At-Risk,Medium Risk,No,4150.97
+JK-15730,Joe Kamberova,Consumer,1662.79,344.24,4867.2,2017-10-07,Retained,85,10,3,4,5,High-Value,Active,Yes,-1318.55
+JK-16090,Juliana Krohn,Consumer,0.0,2854.58,3747.67,2017-12-02,Returning,29,3,4,1,4,High-Value,Active,No,2854.58
+JK-16120,Julie Kriz,Home Office,1241.3,730.64,2932.48,2017-09-04,Retained,118,10,2,4,4,At-Risk,Low Risk,No,-510.66
+JL-15130,Jack Lebron,Consumer,3.98,1162.32,1214.96,2017-12-22,Retained,9,6,5,2,2,Potential Loyalist,Active,No,1158.33
+JL-15175,James Lanier,Home Office,91.48,860.58,1571.52,2017-12-24,Retained,7,5,5,2,2,Potential Loyalist,Active,No,769.11
+JL-15235,Janet Lee,Consumer,386.48,1007.23,2203.7,2017-09-02,Retained,120,5,2,2,3,At-Risk,Low Risk,No,620.75
+JL-15505,Jeremy Lonsdale,Consumer,448.4,2638.95,3173.87,2017-11-11,Retained,50,6,4,2,4,High-Value,Active,No,2190.55
+JL-15835,John Lee,Consumer,7.71,5301.62,9799.92,2017-12-09,Retained,22,11,5,5,5,High-Value,Active,No,5293.91
+JL-15850,John Lucas,Consumer,108.42,0.0,2725.26,2016-04-25,Lost,615,6,1,2,3,At-Risk,High Risk,No,-108.42
+JM-15250,Janet Martin,Consumer,498.61,2660.51,3159.12,2017-11-23,Retained,38,6,4,2,4,High-Value,Active,No,2161.91
+JM-15265,Janet Molinari,Corporate,1077.17,316.32,1804.15,2017-11-23,Retained,38,5,4,2,3,Potential Loyalist,Active,Yes,-760.85
+JM-15535,Jessica Myrick,Consumer,1057.06,40.76,1733.44,2017-09-19,Retained,103,7,3,3,2,Needs Attention,Low Risk,Yes,-1016.3
+JM-15580,Jill Matthias,Consumer,300.92,3.02,303.95,2017-12-30,Retained,1,5,5,2,1,Potential Loyalist,Active,Yes,-297.9
+JM-15655,Jim Mitchum,Corporate,455.06,388.52,864.95,2017-12-22,Retained,9,5,5,2,1,Potential Loyalist,Active,No,-66.54
+JM-15865,John Murray,Consumer,345.32,387.46,7625.08,2017-09-12,Retained,110,7,2,3,5,At-Risk,Low Risk,No,42.14
+JM-16195,Justin MacKendrick,Consumer,160.29,765.85,2833.93,2017-11-03,Retained,58,10,3,4,4,High-Value,Active,No,605.56
+JO-15145,Jack O'Briant,Corporate,1756.71,1098.46,3254.95,2017-11-03,Retained,58,9,3,4,4,High-Value,Active,No,-658.25
+JO-15280,Jas O'Carroll,Consumer,156.52,243.92,1934.27,2017-09-29,Retained,93,6,3,2,3,Needs Attention,Low Risk,No,87.4
+JO-15550,Jesus Ocampo,Home Office,0.0,64.29,1090.84,2017-05-29,Returning,216,5,2,2,2,Lost,Medium Risk,No,64.29
+JP-15460,Jennifer Patt,Corporate,1140.79,266.42,1669.14,2017-11-23,Retained,38,7,4,3,2,Potential Loyalist,Active,Yes,-874.37
+JP-15520,Jeremy Pistek,Consumer,271.9,1824.18,3635.59,2017-12-22,Retained,9,7,5,3,4,High-Value,Active,No,1552.28
+JP-16135,Julie Prescott,Home Office,1601.06,65.34,1707.71,2017-09-19,Retained,103,9,3,4,2,Loyal,Low Risk,Yes,-1535.71
+JR-15670,Jim Radford,Consumer,552.56,0.0,1156.66,2016-05-16,Lost,594,2,1,1,2,Lost,High Risk,No,-552.56
+JR-15700,Jocasta Rupert,Consumer,0.0,863.88,863.88,2017-10-23,New,69,1,3,1,1,Needs Attention,Active,No,863.88
+JR-16210,Justin Ritter,Corporate,130.73,1353.83,2201.69,2017-11-27,Retained,34,5,4,2,3,Potential Loyalist,Active,No,1223.1
+JS-15595,Jill Stevenson,Corporate,783.96,257.51,1417.65,2017-09-02,Retained,120,4,2,1,2,Lost,Low Risk,Yes,-526.45
+JS-15685,Jim Sink,Corporate,437.34,693.72,1131.06,2017-11-18,Retained,43,4,4,1,2,Potential Loyalist,Active,No,256.38
+JS-15880,John Stevenson,Consumer,1977.94,0.0,3868.02,2016-07-14,Lost,535,5,1,2,4,At-Risk,High Risk,No,-1977.94
+JS-15940,Joni Sundaresam,Home Office,184.32,0.0,469.17,2016-09-23,Lost,464,5,1,2,1,Lost,High Risk,No,-184.32
+JS-16030,Joy Smith,Consumer,1449.04,1048.0,2516.49,2017-12-02,Retained,29,6,4,2,3,Potential Loyalist,Active,No,-401.04
+JW-15220,Jane Waco,Corporate,2056.01,5384.55,7721.71,2017-11-18,Retained,43,6,4,2,5,High-Value,Active,No,3328.54
+JW-15955,Joni Wasserman,Consumer,2.61,895.32,1244.09,2017-12-25,Retained,6,7,5,3,2,Potential Loyalist,Active,No,892.71
+JW-16075,Julia West,Consumer,105.26,0.0,1428.73,2016-09-25,Lost,462,4,1,1,2,Lost,High Risk,No,-105.26
+KA-16525,Kelly Andreada,Consumer,186.05,837.89,1519.51,2017-11-24,Retained,37,7,4,3,2,Potential Loyalist,Active,No,651.84
+KB-16240,Karen Bern,Corporate,132.22,2803.4,3152.62,2017-12-26,Retained,5,7,5,3,4,High-Value,Active,No,2671.18
+KB-16315,Karl Braun,Consumer,99.16,510.82,1569.46,2017-03-09,Retained,297,9,1,4,2,At-Risk,Medium Risk,No,411.67
+KB-16405,Katrina Bavinger,Home Office,0.0,753.66,908.82,2017-09-04,Returning,118,3,2,1,1,Lost,Low Risk,No,753.66
+KB-16585,Ken Black,Corporate,360.03,574.52,2744.74,2017-05-14,Retained,231,12,1,5,3,At-Risk,Medium Risk,No,214.49
+KB-16600,Ken Brennan,Corporate,62.22,877.85,983.92,2017-12-29,Retained,2,7,5,3,2,Potential Loyalist,Active,No,815.63
+KC-16255,Karen Carlisle,Corporate,1401.86,0.0,2120.95,2016-11-18,Lost,408,6,1,2,3,At-Risk,High Risk,No,-1401.86
+KC-16540,Kelly Collister,Consumer,3357.28,103.06,3908.26,2017-09-24,Retained,98,4,3,1,4,High-Value,Low Risk,Yes,-3254.22
+KC-16675,Kimberly Carter,Corporate,452.46,681.2,1146.05,2017-11-03,Retained,58,4,3,1,2,Needs Attention,Active,No,228.73
+KD-16270,Karen Daniels,Consumer,6317.16,0.0,8282.36,2016-09-02,Lost,485,5,1,2,5,At-Risk,High Risk,No,-6317.16
+KD-16345,Katherine Ducich,Consumer,0.0,83.28,1888.96,2017-11-19,Returning,42,6,4,2,3,Potential Loyalist,Active,No,83.28
+KD-16495,Keith Dawkins,Corporate,504.86,530.41,8181.26,2017-09-09,Retained,113,12,2,5,5,At-Risk,Low Risk,No,25.55
+KD-16615,Ken Dana,Corporate,258.58,648.58,2243.51,2017-03-16,Retained,290,5,1,2,3,At-Risk,Medium Risk,No,390.01
+KE-16420,Katrina Edelman,Corporate,65.07,279.14,1686.73,2017-12-04,Retained,27,8,5,3,2,Potential Loyalist,Active,No,214.07
+KF-16285,Karen Ferguson,Home Office,4173.81,5825.46,10604.27,2017-09-24,Retained,98,7,3,3,5,High-Value,Low Risk,No,1651.65
+KH-16330,Katharine Harms,Corporate,717.93,1568.92,3312.86,2017-11-20,Retained,41,8,4,3,4,High-Value,Active,No,850.99
+KH-16360,Katherine Hughes,Consumer,1053.57,1840.15,3100.61,2017-12-29,Retained,2,6,5,2,4,High-Value,Active,No,786.58
+KH-16510,Keith Herrera,Consumer,0.0,4021.24,5952.86,2017-12-08,Returning,23,7,5,3,5,High-Value,Active,No,4021.24
+KH-16630,Ken Heidel,Corporate,79.59,278.97,3918.97,2017-11-02,Retained,59,9,3,4,4,High-Value,Active,No,199.38
+KH-16690,Kristen Hastings,Corporate,95.76,845.8,5990.8,2017-12-28,Retained,3,7,5,3,5,High-Value,Active,No,750.04
+KL-16555,Kelly Lampkin,Corporate,1069.46,2185.33,5016.49,2017-12-14,Retained,17,8,5,3,5,High-Value,Active,No,1115.87
+KL-16645,Ken Lonsdale,Consumer,3996.7,570.39,14175.23,2017-11-13,Retained,48,12,4,5,5,High-Value,Active,Yes,-3426.31
+KM-16225,Kalyca Meade,Corporate,119.26,468.88,2260.96,2017-12-16,Retained,15,6,5,2,3,Potential Loyalist,Active,No,349.62
+KM-16375,Katherine Murray,Home Office,284.03,887.29,5620.19,2017-11-04,Retained,57,8,3,3,5,High-Value,Active,No,603.26
+KM-16660,Khloe Miller,Consumer,38.21,273.93,453.54,2017-12-15,Retained,16,5,5,2,1,Potential Loyalist,Active,No,235.71
+KM-16720,Kunst Miller,Consumer,633.04,1271.17,4909.47,2017-12-02,Retained,29,8,4,3,5,High-Value,Active,No,638.13
+KN-16390,Katherine Nockton,Corporate,0.0,987.99,2617.27,2017-12-11,Returning,20,9,5,4,3,Loyal,Active,No,987.99
+KN-16450,Kean Nguyen,Corporate,0.0,274.2,2171.96,2017-11-08,Returning,53,5,4,2,3,Potential Loyalist,Active,No,274.2
+KN-16705,Kristina Nunn,Home Office,86.2,1296.27,2280.58,2017-09-23,Retained,99,8,3,3,3,Needs Attention,Low Risk,No,1210.07
+KS-16300,Karen Seio,Corporate,0.0,61.88,88.47,2017-03-10,Returning,296,3,1,1,1,Lost,Medium Risk,No,61.88
+KT-16465,Kean Takahito,Consumer,1626.35,0.0,3057.1,2016-12-04,Lost,392,7,1,3,4,At-Risk,High Risk,No,-1626.35
+KT-16480,Kean Thornton,Consumer,1020.89,318.86,4642.09,2017-09-21,Retained,101,10,3,4,5,High-Value,Low Risk,Yes,-702.03
+KW-16435,Katrina Willman,Consumer,67.0,598.82,4416.52,2017-09-25,Retained,97,5,3,2,5,High-Value,Low Risk,No,531.82
+KW-16570,Kelly Williams,Consumer,0.0,0.0,449.1,2015-11-20,Inactive before 2016,772,4,1,1,1,Lost,High Risk,No,0.0
+LA-16780,Laura Armstrong,Corporate,6451.22,127.69,8673.22,2017-07-29,Retained,155,11,2,5,5,At-Risk,Low Risk,Yes,-6323.53
+LB-16735,Larry Blacks,Consumer,21.48,28.71,50.19,2017-11-12,Retained,49,3,4,1,1,Potential Loyalist,Active,No,7.23
+LB-16795,Laurel Beltran,Home Office,2714.62,1678.49,4985.68,2017-07-31,Retained,153,8,2,3,5,At-Risk,Low Risk,No,-1036.13
+LC-16870,Lena Cacioppo,Consumer,426.67,1315.06,2580.7,2017-12-03,Retained,28,8,4,3,3,Potential Loyalist,Active,No,888.39
+LC-16885,Lena Creighton,Consumer,1031.27,1124.44,7663.13,2017-12-14,Retained,17,12,5,5,5,High-Value,Active,No,93.17
+LC-16930,Linda Cazamias,Corporate,3949.44,460.88,4492.95,2017-11-19,Retained,42,8,4,3,5,High-Value,Active,Yes,-3488.56
+LC-16960,Lindsay Castell,Home Office,532.18,0.0,3246.63,2016-10-20,Lost,437,4,1,1,4,At-Risk,High Risk,No,-532.18
+LC-17050,Liz Carlisle,Consumer,866.4,328.56,2095.06,2017-11-06,Retained,55,5,3,2,3,Needs Attention,Active,Yes,-537.84
+LC-17140,Logan Currie,Consumer,1075.06,1269.86,2633.58,2017-12-17,Retained,14,9,5,4,3,Loyal,Active,No,194.8
+LD-16855,Lela Donovan,Corporate,5.3,0.0,5.3,2016-06-26,Lost,553,1,1,1,1,Lost,High Risk,No,-5.3
+LD-17005,Lisa DeCherney,Consumer,352.61,0.0,1961.93,2016-11-11,Lost,415,4,1,1,3,At-Risk,High Risk,No,-352.61
+LE-16810,Laurel Elliston,Consumer,641.96,650.69,1469.45,2017-12-09,Retained,22,6,5,2,2,Potential Loyalist,Active,No,8.73
+LF-17185,Luke Foster,Consumer,7.15,256.75,3930.51,2017-12-08,Retained,23,7,5,3,4,High-Value,Active,No,249.6
+LH-16750,Larry Hughes,Consumer,0.0,280.86,287.43,2017-08-01,Returning,152,3,2,1,1,Lost,Low Risk,No,280.86
+LH-16900,Lena Hernandez,Consumer,401.06,315.29,2295.33,2017-12-09,Retained,22,9,5,4,3,Loyal,Active,No,-85.77
+LH-17020,Lisa Hazard,Consumer,38.29,120.78,318.24,2017-05-05,Retained,240,4,1,1,1,Lost,Medium Risk,No,82.49
+LH-17155,Logan Haushalter,Consumer,1503.24,0.0,1739.69,2016-12-10,Lost,386,9,1,4,3,At-Risk,High Risk,No,-1503.24
+LL-16840,Lauren Leatherbury,Consumer,0.0,121.55,2741.2,2017-04-25,Returning,250,6,1,2,3,At-Risk,Medium Risk,No,121.55
+LM-17065,Liz MacKendrick,Consumer,53.87,0.0,1346.77,2016-12-04,Lost,392,5,1,2,2,Lost,High Risk,No,-53.87
+LO-17170,Lori Olson,Corporate,0.0,421.4,644.35,2017-12-28,Returning,3,5,5,2,1,Potential Loyalist,Active,No,421.4
+LP-17080,Liz Pelletier,Consumer,524.62,227.72,756.61,2017-11-20,Retained,41,4,4,1,1,Potential Loyalist,Active,Yes,-296.9
+LP-17095,Liz Preis,Consumer,914.61,2738.79,3653.4,2017-12-21,Retained,10,7,5,3,4,High-Value,Active,No,1824.17
+LR-16915,Lena Radford,Consumer,2003.93,649.0,5142.89,2017-12-04,Retained,27,6,5,2,5,High-Value,Active,Yes,-1354.93
+LR-17035,Lisa Ryan,Corporate,548.0,393.06,1879.31,2017-08-20,Retained,133,5,2,2,3,At-Risk,Low Risk,No,-154.94
+LS-16945,Linda Southworth,Corporate,2347.78,476.15,2845.27,2017-07-05,Retained,179,6,2,2,4,At-Risk,Low Risk,Yes,-1871.62
+LS-16975,Lindsay Shagiari,Home Office,329.25,1362.6,2988.67,2017-12-10,Retained,21,9,5,4,4,High-Value,Active,No,1033.35
+LS-17200,Luke Schmidt,Corporate,100.62,237.19,1010.26,2017-09-25,Retained,97,6,3,2,2,Needs Attention,Low Risk,No,136.57
+LS-17230,Lycoris Saunders,Consumer,0.0,0.0,368.88,2015-11-14,Inactive before 2016,778,3,1,1,1,Lost,High Risk,No,0.0
+LS-17245,Lynn Smith,Consumer,186.87,164.34,1008.14,2017-11-26,Retained,35,6,4,2,2,Potential Loyalist,Active,No,-22.53
+LT-16765,Larry Tron,Consumer,0.0,74.35,329.88,2017-12-04,Returning,27,3,5,1,1,Potential Loyalist,Active,No,74.35
+LT-17110,Liz Thompson,Consumer,647.42,291.7,2936.25,2017-11-26,Retained,35,8,4,3,4,High-Value,Active,Yes,-355.72
+LW-16825,Laurel Workman,Corporate,499.3,20.64,2238.06,2017-10-03,Retained,89,5,3,2,3,Needs Attention,Active,Yes,-478.66
+LW-16990,Lindsay Williams,Corporate,1691.61,1538.7,3230.31,2017-11-27,Retained,34,6,4,2,4,High-Value,Active,No,-152.91
+LW-17125,Liz Willingham,Consumer,1120.73,10.36,1259.04,2017-06-08,Retained,206,3,2,1,2,Lost,Medium Risk,Yes,-1110.37
+LW-17215,Luke Weiss,Consumer,1326.82,308.41,5420.51,2017-12-09,Retained,22,7,5,3,5,High-Value,Active,Yes,-1018.41
+MA-17560,Matt Abelman,Home Office,94.64,109.24,4299.16,2017-10-27,Retained,65,11,3,5,5,High-Value,Active,No,14.6
+MA-17995,Michelle Arnett,Home Office,1799.47,191.65,2453.28,2017-06-27,Retained,187,6,2,2,3,At-Risk,Medium Risk,Yes,-1607.82
+MB-17305,Maria Bertelson,Consumer,448.45,566.7,1548.7,2017-11-12,Retained,49,10,4,4,2,Loyal,Active,No,118.25
+MB-18085,Mick Brown,Consumer,559.65,849.04,1428.23,2017-11-16,Retained,45,7,4,3,2,Potential Loyalist,Active,No,289.39
+MC-17275,Marc Crier,Consumer,180.85,14.73,2725.98,2017-10-15,Retained,77,8,3,3,3,Needs Attention,Active,Yes,-166.12
+MC-17425,Mark Cousins,Corporate,3581.76,0.0,4432.14,2016-11-26,Lost,400,5,1,2,5,At-Risk,High Risk,No,-3581.76
+MC-17575,Matt Collins,Consumer,33.9,633.78,1303.89,2017-12-03,Retained,28,8,4,3,2,Potential Loyalist,Active,No,599.88
+MC-17590,Matt Collister,Corporate,880.45,163.55,2426.07,2017-11-09,Retained,52,6,4,2,3,Potential Loyalist,Active,Yes,-716.9
+MC-17605,Matt Connell,Corporate,39.0,658.4,2258.19,2017-09-09,Retained,113,8,2,3,3,At-Risk,Low Risk,No,619.4
+MC-17635,Matthew Clasen,Corporate,511.95,193.27,795.15,2017-06-24,Retained,190,4,2,1,1,Lost,Medium Risk,Yes,-318.68
+MC-17845,Michael Chen,Consumer,491.93,2105.22,3805.71,2017-12-29,Retained,2,7,5,3,4,High-Value,Active,No,1613.29
+MC-18100,Mick Crebagga,Consumer,93.36,845.86,2218.98,2017-11-19,Retained,42,10,4,4,3,Loyal,Active,No,752.5
+MC-18130,Mike Caudle,Corporate,1444.04,0.0,1582.0,2016-12-26,Lost,370,5,1,2,2,Lost,High Risk,No,-1444.04
+MD-17350,Maribeth Dona,Consumer,103.05,1031.1,3766.38,2017-09-04,Retained,118,7,2,3,4,At-Risk,Low Risk,No,928.05
+MD-17860,Michael Dominguez,Corporate,0.0,1090.13,1204.91,2017-11-24,Returning,37,5,4,2,2,Potential Loyalist,Active,No,1090.13
+ME-17320,Maria Etezadi,Home Office,5408.65,874.41,10663.73,2017-11-18,Retained,43,10,4,4,5,High-Value,Active,Yes,-4534.24
+ME-17725,Max Engle,Consumer,141.21,1607.83,1908.45,2017-12-02,Retained,29,8,4,3,3,Potential Loyalist,Active,No,1466.62
+ME-18010,Michelle Ellison,Corporate,0.0,51.17,1256.94,2017-09-29,Returning,93,4,3,1,2,Needs Attention,Low Risk,No,51.17
+MF-17665,Maureen Fritzler,Corporate,385.05,0.0,937.04,2016-11-04,Lost,422,5,1,2,1,Lost,High Risk,No,-385.05
+MF-18250,Monica Federle,Corporate,0.0,1152.87,1758.3,2017-12-23,Returning,8,5,5,2,3,Potential Loyalist,Active,No,1152.87
+MG-17650,Matthew Grinstein,Home Office,736.59,1738.35,3785.28,2017-12-01,Retained,30,7,4,3,4,High-Value,Active,No,1001.77
+MG-17680,Maureen Gastineau,Home Office,0.0,2208.32,2350.19,2017-09-29,Returning,93,4,3,1,3,Needs Attention,Low Risk,No,2208.32
+MG-17695,Maureen Gnade,Consumer,835.17,0.0,1342.28,2016-06-23,Lost,556,3,1,1,2,Lost,High Risk,No,-835.17
+MG-17875,Michael Grace,Home Office,207.48,147.18,1242.83,2017-09-05,Retained,117,5,2,2,2,Lost,Low Risk,No,-60.3
+MG-17890,Michael Granlund,Home Office,137.66,330.24,776.38,2017-09-22,Retained,100,9,3,4,1,Loyal,Low Risk,No,192.59
+MG-18145,Mike Gockenbach,Consumer,0.0,1415.61,3061.54,2017-10-07,Returning,85,4,3,1,4,High-Value,Active,No,1415.61
+MG-18205,Mitch Gastineau,Corporate,0.0,16.74,16.74,2017-04-10,New,265,1,1,1,1,Lost,Medium Risk,No,16.74
+MH-17290,Marc Harrigan,Home Office,661.92,1689.71,2394.02,2017-09-02,Retained,120,6,2,2,3,At-Risk,Low Risk,No,1027.79
+MH-17440,Mark Haberlin,Corporate,279.27,0.0,400.02,2016-12-19,Lost,377,4,1,1,1,Lost,High Risk,No,-279.27
+MH-17455,Mark Hamilton,Consumer,1619.25,530.73,2456.18,2017-10-06,Retained,86,8,3,3,3,Needs Attention,Active,Yes,-1088.52
+MH-17620,Matt Hagelstein,Corporate,37.78,1170.56,1252.8,2017-07-28,Retained,156,4,2,1,2,Lost,Low Risk,No,1132.79
+MH-17785,Maya Herman,Corporate,104.7,9.25,2203.78,2017-09-23,Retained,99,7,3,3,3,Needs Attention,Low Risk,Yes,-95.45
+MH-18025,Michelle Huthwaite,Consumer,0.0,1632.22,2984.95,2017-11-11,Returning,50,5,4,2,4,High-Value,Active,No,1632.22
+MH-18115,Mick Hernandez,Home Office,1416.3,4086.79,5503.09,2017-12-25,Retained,6,9,5,4,5,High-Value,Active,No,2670.48
+MJ-17740,Max Jones,Consumer,5152.27,993.16,6320.75,2017-12-08,Retained,23,7,5,3,5,High-Value,Active,Yes,-4159.11
+MK-17905,Michael Kennedy,Corporate,1812.66,89.92,2302.37,2017-12-02,Retained,29,8,4,3,3,Potential Loyalist,Active,Yes,-1722.74
+MK-18160,Mike Kennedy,Consumer,100.25,678.74,1031.6,2017-05-04,Retained,241,4,1,1,2,Lost,Medium Risk,No,578.49
+ML-17395,Marina Lichtenstein,Corporate,595.97,85.5,2722.84,2017-10-22,Retained,70,9,3,4,3,Loyal,Active,Yes,-510.47
+ML-17410,Maris LaWare,Consumer,36.24,2008.53,2921.5,2017-11-06,Retained,55,6,3,2,4,High-Value,Active,No,1972.29
+ML-17755,Max Ludwig,Home Office,158.81,1913.1,2071.91,2017-12-01,Retained,30,7,4,3,3,Potential Loyalist,Active,No,1754.29
+ML-18040,Michelle Lonsdale,Corporate,0.0,742.08,742.08,2017-10-12,New,80,3,3,1,1,Needs Attention,Active,No,742.08
+ML-18265,Muhammed Lee,Consumer,0.0,151.96,162.23,2017-09-21,Returning,101,2,3,1,1,Needs Attention,Low Risk,No,151.96
+MM-17260,Magdelene Morse,Consumer,692.5,484.56,1314.02,2017-07-15,Retained,169,4,2,1,2,Lost,Low Risk,No,-207.94
+MM-17920,Michael Moore,Consumer,2324.95,243.0,3794.08,2017-12-23,Retained,8,11,5,5,4,High-Value,Active,Yes,-2081.95
+MM-18055,Michelle Moray,Consumer,0.0,1678.76,2749.88,2017-10-30,Returning,62,8,3,3,3,Needs Attention,Active,No,1678.76
+MM-18280,Muhammed MacIntyre,Corporate,295.92,84.38,775.41,2017-10-06,Retained,86,9,3,4,1,Loyal,Active,Yes,-211.54
+MN-17935,Michael Nguyen,Consumer,15.23,1867.34,2477.95,2017-11-26,Retained,35,6,4,2,3,Potential Loyalist,Active,No,1852.11
+MO-17500,Mary O'Rourke,Consumer,813.96,91.28,922.49,2017-10-19,Retained,73,4,3,1,1,Needs Attention,Active,Yes,-722.69
+MO-17800,Meg O'Connel,Home Office,22.0,1425.66,1687.03,2017-09-17,Retained,105,8,2,3,2,At-Risk,Low Risk,No,1403.66
+MO-17950,Michael Oakman,Consumer,0.0,24.0,154.29,2017-07-03,Returning,181,2,2,1,1,Lost,Medium Risk,No,24.0
+MP-17470,Mark Packer,Home Office,54.99,0.0,3206.13,2016-01-11,Lost,720,7,1,3,4,At-Risk,High Risk,No,-54.99
+MP-17965,Michael Paige,Corporate,2014.18,341.26,3983.64,2017-10-19,Retained,73,9,3,4,4,High-Value,Active,Yes,-1672.92
+MP-18175,Mike Pelletier,Home Office,654.9,460.71,5087.92,2017-12-14,Retained,17,9,5,4,5,High-Value,Active,No,-194.19
+MR-17545,Mathew Reese,Home Office,0.0,501.58,639.18,2017-08-27,Returning,126,4,2,1,1,Lost,Low Risk,No,501.58
+MS-17365,Maribeth Schnelling,Consumer,4205.43,127.46,7443.69,2017-04-01,Retained,274,10,1,4,5,At-Risk,Medium Risk,Yes,-4077.97
+MS-17530,MaryBeth Skach,Consumer,116.96,0.0,475.66,2016-10-22,Lost,435,4,1,1,1,Lost,High Risk,No,-116.96
+MS-17710,Maurice Satty,Consumer,519.76,0.0,1613.4,2016-11-12,Lost,414,6,1,2,2,Lost,High Risk,No,-519.76
+MS-17770,Maxwell Schwartz,Consumer,1879.81,193.95,3144.68,2017-08-31,Retained,122,9,2,4,4,At-Risk,Low Risk,Yes,-1685.86
+MS-17830,Melanie Seite,Consumer,239.37,0.0,370.35,2016-10-04,Lost,453,4,1,1,1,Lost,High Risk,No,-239.37
+MS-17980,Michael Stewart,Corporate,0.0,588.01,855.12,2017-12-04,Returning,27,6,5,2,1,Potential Loyalist,Active,No,588.01
+MT-17815,Meg Tillman,Consumer,2537.52,335.38,2890.14,2017-11-11,Retained,50,6,4,2,4,High-Value,Active,Yes,-2202.14
+MT-18070,Michelle Tran,Home Office,151.82,823.72,1319.45,2017-06-10,Retained,204,4,2,1,2,Lost,Medium Risk,No,671.9
+MV-17485,Mark Van Huff,Consumer,226.84,1081.92,1560.05,2017-12-03,Retained,28,9,4,4,2,Loyal,Active,No,855.08
+MV-18190,Mike Vittorini,Consumer,1358.89,63.34,1734.57,2017-12-11,Retained,20,7,5,3,2,Potential Loyalist,Active,Yes,-1295.55
+MW-18220,Mitch Webber,Consumer,40.0,31.44,5341.9,2017-12-13,Retained,18,7,5,3,5,High-Value,Active,No,-8.56
+MW-18235,Mitch Willingham,Corporate,0.0,1919.98,5253.88,2017-11-16,Returning,45,2,4,1,5,High-Value,Active,No,1919.98
+MY-17380,Maribeth Yedwab,Corporate,874.31,1374.22,2254.28,2017-12-01,Retained,30,7,4,3,3,Potential Loyalist,Active,No,499.91
+MY-18295,Muhammed Yedwab,Corporate,1813.07,151.64,4152.7,2017-10-20,Retained,72,11,3,5,4,High-Value,Active,Yes,-1661.43
+MZ-17335,Maria Zettner,Home Office,170.98,45.66,593.61,2017-11-30,Retained,31,4,4,1,1,Potential Loyalist,Active,Yes,-125.32
+MZ-17515,Mary Zewe,Corporate,22.16,347.58,2564.91,2017-03-23,Retained,283,6,1,2,3,At-Risk,Medium Risk,No,325.42
+NB-18580,Nicole Brennan,Corporate,0.0,0.0,273.87,2014-10-22,Inactive before 2016,1166,2,1,1,1,Lost,High Risk,No,0.0
+NB-18655,Nona Balk,Corporate,910.91,218.99,1972.6,2017-12-11,Retained,20,9,5,4,3,Loyal,Active,Yes,-691.92
+NC-18340,Nat Carroll,Consumer,123.66,891.53,2461.4,2017-05-20,Retained,225,5,2,2,3,At-Risk,Medium Risk,No,767.87
+NC-18415,Nathan Cano,Consumer,305.25,1729.29,2218.99,2017-11-19,Retained,42,6,4,2,3,Potential Loyalist,Active,No,1424.04
+NC-18535,Nick Crebassa,Corporate,58.42,5773.14,8241.74,2017-12-24,Retained,7,7,5,3,5,High-Value,Active,No,5714.73
+NC-18625,Noah Childs,Corporate,752.41,824.24,1821.74,2017-06-09,Retained,205,5,2,2,3,At-Risk,Medium Risk,No,71.83
+ND-18370,Natalie DeCherney,Consumer,132.63,1094.86,4326.14,2017-12-03,Retained,28,9,4,4,5,High-Value,Active,No,962.24
+ND-18460,Neil Ducich,Corporate,0.0,2459.1,2893.46,2017-06-30,Returning,184,6,2,2,4,At-Risk,Medium Risk,No,2459.1
+NF-18385,Natalie Fritzler,Consumer,842.39,1782.1,8322.83,2017-10-12,Retained,80,7,3,3,5,High-Value,Active,No,939.7
+NF-18475,Neil Französisch,Home Office,11.42,0.0,377.16,2016-07-23,Lost,526,4,1,1,1,Lost,High Risk,No,-11.42
+NF-18595,Nicole Fjeld,Home Office,0.0,396.11,2031.47,2017-09-07,Returning,115,7,2,3,3,At-Risk,Low Risk,No,396.11
+NG-18355,Nat Gilpin,Corporate,0.0,1249.06,1869.58,2017-11-12,Returning,49,5,4,2,3,Potential Loyalist,Active,No,1249.06
+NG-18430,Nathan Gelder,Consumer,0.0,779.16,1395.94,2017-11-12,Returning,49,5,4,2,2,Potential Loyalist,Active,No,779.16
+NH-18610,Nicole Hansen,Corporate,15.94,2248.14,2673.29,2017-06-24,Retained,190,7,2,3,3,At-Risk,Medium Risk,No,2232.2
+NK-18490,Neil Knudson,Home Office,332.0,233.42,572.05,2017-10-21,Retained,71,7,3,3,1,Needs Attention,Active,No,-98.58
+NL-18310,Nancy Lomonaco,Home Office,38.88,1158.88,1418.09,2017-11-02,Retained,59,4,3,1,2,Needs Attention,Active,No,1120.0
+NM-18445,Nathan Mautz,Home Office,0.0,13.92,6459.34,2017-07-23,Returning,161,7,2,3,5,At-Risk,Low Risk,No,13.92
+NM-18520,Neoma Murray,Consumer,2041.88,5.76,2161.98,2017-04-30,Retained,245,10,1,4,3,At-Risk,Medium Risk,Yes,-2036.12
+NP-18325,Naresj Patel,Consumer,0.0,92.94,5529.62,2017-12-05,Returning,26,6,5,2,5,High-Value,Active,No,92.94
+NP-18670,Nora Paige,Consumer,1015.54,2353.94,3908.4,2017-11-02,Retained,59,5,3,2,4,High-Value,Active,No,1338.4
+NP-18685,Nora Pelletier,Home Office,98.96,0.0,1228.7,2016-11-19,Lost,407,6,1,2,2,Lost,High Risk,No,-98.96
+NP-18700,Nora Preis,Consumer,2279.89,454.37,7903.18,2017-08-14,Retained,139,7,2,3,5,At-Risk,Low Risk,Yes,-1825.52
+NR-18550,Nick Radford,Consumer,803.7,1111.7,2367.28,2017-06-03,Retained,211,5,2,2,3,At-Risk,Medium Risk,No,307.99
+NS-18505,Neola Schneider,Consumer,527.22,2048.64,2575.86,2017-12-24,Retained,7,4,5,1,3,Potential Loyalist,Active,No,1521.42
+NS-18640,Noel Staavos,Corporate,1458.39,167.18,2964.82,2017-07-09,Retained,175,13,2,5,4,At-Risk,Low Risk,Yes,-1291.21
+NW-18400,Natalie Webber,Consumer,184.15,30.32,7234.01,2017-07-11,Retained,173,7,2,3,5,At-Risk,Low Risk,Yes,-153.83
+NZ-18565,Nick Zandusky,Home Office,487.85,482.04,2488.31,2017-10-06,Retained,86,9,3,4,3,Loyal,Active,No,-5.81
+ON-18715,Odella Nelson,Corporate,853.45,0.0,1567.52,2016-11-15,Lost,411,9,1,4,2,At-Risk,High Risk,No,-853.45
+OT-18730,Olvera Toch,Consumer,2945.47,692.19,3818.62,2017-10-26,Retained,66,5,3,2,4,High-Value,Active,Yes,-2253.28
+PA-19060,Pete Armstrong,Home Office,70.88,114.85,729.41,2017-09-18,Retained,104,6,3,2,1,Needs Attention,Low Risk,No,43.97
+PB-18805,Patrick Bzostek,Home Office,219.12,497.04,740.36,2017-12-05,Retained,26,3,5,1,1,Potential Loyalist,Active,No,277.92
+PB-19105,Peter Bühler,Consumer,11.99,71.68,688.32,2017-11-03,Retained,58,4,3,1,1,Needs Attention,Active,No,59.68
+PB-19150,Philip Brown,Consumer,383.8,199.8,1456.95,2017-09-24,Retained,98,8,3,3,2,Needs Attention,Low Risk,No,-184.0
+PB-19210,Phillip Breyer,Corporate,69.93,0.0,132.74,2016-02-11,Lost,689,2,1,1,1,Lost,High Risk,No,-69.93
+PC-18745,Pamela Coakley,Corporate,257.39,1.19,1832.06,2017-12-28,Retained,3,4,5,1,3,Potential Loyalist,Active,Yes,-256.2
+PC-19000,Pauline Chand,Home Office,0.0,0.0,1061.49,2015-08-01,Inactive before 2016,883,2,1,1,2,Lost,High Risk,No,0.0
+PF-19120,Peter Fuller,Consumer,0.0,0.0,9062.86,2015-09-17,Inactive before 2016,836,4,1,1,5,At-Risk,High Risk,No,0.0
+PF-19165,Philip Fox,Consumer,1782.8,169.28,2770.0,2017-06-17,Retained,197,6,2,2,4,At-Risk,Medium Risk,Yes,-1613.52
+PF-19225,Phillip Flathmann,Consumer,1636.91,569.22,2206.13,2017-09-07,Retained,115,5,2,2,3,At-Risk,Low Risk,Yes,-1067.68
+PG-18820,Patrick Gardner,Consumer,2088.24,366.99,3086.91,2017-11-24,Retained,37,13,4,5,4,High-Value,Active,Yes,-1721.25
+PG-18895,Paul Gonzalez,Consumer,39.12,780.25,1987.16,2017-11-03,Retained,58,9,3,4,3,Loyal,Active,No,741.13
+PH-18790,Patricia Hirasaki,Home Office,0.0,729.65,729.65,2017-10-21,New,71,1,3,1,1,Needs Attention,Active,No,729.65
+PJ-18835,Patrick Jones,Corporate,23.6,116.91,1220.09,2017-11-21,Retained,40,8,4,3,2,Potential Loyalist,Active,No,93.31
+PJ-19015,Pauline Johnson,Consumer,235.99,1432.59,1824.23,2017-08-18,Retained,135,7,2,3,3,At-Risk,Low Risk,No,1196.6
+PK-18910,Paul Knutson,Home Office,1422.25,0.0,1441.15,2016-09-03,Lost,484,2,1,1,2,Lost,High Risk,No,-1422.25
+PK-19075,Pete Kriz,Consumer,2001.92,5979.14,8646.93,2017-12-21,Retained,10,12,5,5,5,High-Value,Active,No,3977.22
+PL-18925,Paul Lucas,Home Office,83.98,89.7,239.48,2017-12-15,Retained,16,5,5,2,1,Potential Loyalist,Active,No,5.73
+PM-18940,Paul MacIntyre,Consumer,1056.86,0.0,1405.4,2016-12-09,Lost,387,3,1,1,2,Lost,High Risk,No,-1056.86
+PM-19135,Peter McVee,Home Office,91.54,691.14,4115.66,2017-11-09,Retained,52,4,4,1,4,High-Value,Active,No,599.6
+PN-18775,Parhena Norris,Home Office,656.03,791.97,1467.15,2017-11-30,Retained,31,8,4,3,2,Potential Loyalist,Active,No,135.94
+PO-18850,Patrick O'Brill,Consumer,1272.87,5308.11,7473.83,2017-12-26,Retained,5,11,5,5,5,High-Value,Active,No,4035.24
+PO-18865,Patrick O'Donnell,Consumer,206.64,1139.46,2493.21,2017-12-30,Retained,1,7,5,3,3,Potential Loyalist,Active,No,932.82
+PO-19180,Philisse Overcash,Home Office,1571.1,483.62,4893.04,2017-07-23,Retained,161,9,2,4,5,At-Risk,Low Risk,Yes,-1087.48
+PO-19195,Phillina Ober,Home Office,0.0,236.72,1056.86,2017-10-05,Returning,87,5,3,2,2,Needs Attention,Active,No,236.72
+PP-18955,Paul Prost,Home Office,2975.1,1264.53,7252.61,2017-09-24,Retained,98,10,3,4,5,High-Value,Low Risk,Yes,-1710.57
+PR-18880,Patrick Ryan,Consumer,0.0,1527.93,1840.18,2017-11-24,Returning,37,5,4,2,3,Potential Loyalist,Active,No,1527.93
+PS-18760,Pamela Stobb,Consumer,454.82,1079.96,2181.48,2017-09-14,Retained,108,6,2,2,3,At-Risk,Low Risk,No,625.14
+PS-18970,Paul Stevenson,Home Office,8.0,481.48,1278.64,2017-10-22,Retained,70,8,3,3,2,Needs Attention,Active,No,473.48
+PS-19045,Penelope Sewall,Home Office,12.9,3760.92,6843.63,2017-05-08,Retained,237,7,1,3,5,At-Risk,Medium Risk,No,3748.02
+PT-19090,Pete Takahito,Consumer,93.46,61.94,160.57,2017-10-20,Retained,72,4,3,1,1,Needs Attention,Active,No,-31.52
+PV-18985,Paul Van Hugh,Home Office,544.02,1777.86,2876.05,2017-10-02,Retained,90,5,3,2,4,High-Value,Active,No,1233.84
+PW-19030,Pauline Webber,Corporate,1523.46,1607.69,3454.92,2017-11-14,Retained,47,10,4,4,4,High-Value,Active,No,84.23
+PW-19240,Pierre Wener,Consumer,10.09,0.0,3922.42,2016-09-22,Lost,465,7,1,3,4,At-Risk,High Risk,No,-10.09
+QJ-19255,Quincy Jones,Corporate,471.28,896.51,6108.34,2017-12-05,Retained,26,9,5,4,5,High-Value,Active,No,425.23
+RA-19285,Ralph Arnett,Consumer,3.98,1290.69,2617.91,2017-12-25,Retained,6,9,5,4,3,Loyal,Active,No,1286.71
+RA-19885,Ruben Ausman,Corporate,77.88,1511.3,3832.31,2017-11-17,Retained,44,7,4,3,4,High-Value,Active,No,1433.42
+RA-19915,Russell Applegate,Consumer,487.22,514.67,4793.54,2017-12-18,Retained,13,9,5,4,5,High-Value,Active,No,27.45
+RA-19945,Ryan Akin,Consumer,0.0,467.74,1686.92,2017-10-30,Returning,62,5,3,2,2,Needs Attention,Active,No,467.74
+RB-19330,Randy Bradley,Consumer,0.0,337.82,1008.2,2017-10-23,Returning,69,2,3,1,2,Needs Attention,Active,No,337.82
+RB-19360,Raymond Buch,Consumer,914.06,14203.28,15117.34,2017-09-25,Retained,97,6,3,2,5,High-Value,Low Risk,No,13289.22
+RB-19435,Richard Bierner,Consumer,0.0,821.89,2663.09,2017-12-11,Returning,20,8,5,3,3,Potential Loyalist,Active,No,821.89
+RB-19465,Rick Bensley,Home Office,2787.64,700.69,4715.47,2017-12-21,Retained,10,12,5,5,5,High-Value,Active,Yes,-2086.95
+RB-19570,Rob Beeghly,Consumer,299.15,229.39,528.55,2017-12-05,Retained,26,5,5,2,1,Potential Loyalist,Active,No,-69.76
+RB-19645,Robert Barroso,Corporate,58.58,0.0,221.08,2016-03-22,Lost,649,5,1,2,1,Lost,High Risk,No,-58.58
+RB-19705,Roger Barcio,Home Office,0.0,1775.87,2067.45,2017-11-06,Returning,55,4,3,1,3,Needs Attention,Active,No,1775.87
+RB-19795,Ross Baird,Home Office,1840.62,3752.24,5633.32,2017-11-28,Retained,33,8,4,3,5,High-Value,Active,No,1911.62
+RC-19825,Roy Collins,Consumer,941.85,0.0,966.41,2016-12-26,Lost,370,6,1,2,2,Lost,High Risk,No,-941.85
+RC-19960,Ryan Crowe,Consumer,323.08,34.5,885.75,2017-09-11,Retained,111,6,2,2,1,Lost,Low Risk,Yes,-288.57
+RD-19480,Rick Duston,Consumer,145.71,2172.2,4272.93,2017-10-19,Retained,73,8,3,3,4,High-Value,Active,No,2026.49
+RD-19585,Rob Dowd,Consumer,49.44,261.11,2912.89,2017-07-03,Retained,181,10,2,4,4,At-Risk,Medium Risk,No,211.67
+RD-19660,Robert Dilbeck,Home Office,713.68,1577.94,2786.63,2017-09-07,Retained,115,5,2,2,4,At-Risk,Low Risk,No,864.26
+RD-19720,Roger Demir,Consumer,698.55,392.45,1419.74,2017-12-09,Retained,22,10,5,4,2,Loyal,Active,No,-306.1
+RD-19810,Ross DeVincentis,Home Office,364.57,750.72,1137.62,2017-12-16,Retained,15,8,5,3,2,Potential Loyalist,Active,No,386.15
+RD-19900,Ruben Dartt,Consumer,1154.28,317.62,3133.92,2017-09-07,Retained,115,9,2,4,4,At-Risk,Low Risk,Yes,-836.66
+RD-19930,Russell D'Ascenzo,Consumer,0.0,289.07,970.94,2017-11-18,Returning,43,4,4,1,2,Potential Loyalist,Active,No,289.07
+RE-19405,Ricardo Emerson,Consumer,0.0,0.0,48.36,2014-12-29,Inactive before 2016,1098,1,1,1,1,Lost,High Risk,No,0.0
+RE-19450,Richard Eichhorn,Consumer,29.61,26.88,876.7,2017-03-03,Retained,303,5,1,2,1,Lost,Medium Risk,No,-2.73
+RF-19345,Randy Ferguson,Corporate,2695.72,0.0,3309.15,2016-12-05,Lost,391,8,1,3,4,At-Risk,High Risk,No,-2695.72
+RF-19735,Roland Fjeld,Consumer,525.11,1211.39,2341.3,2017-10-02,Retained,90,7,3,3,3,Needs Attention,Active,No,686.28
+RF-19840,Roy Französisch,Consumer,799.56,49.62,945.22,2017-12-24,Retained,7,8,5,3,1,Potential Loyalist,Active,Yes,-749.94
+RH-19495,Rick Hansen,Consumer,0.0,129.66,3621.38,2017-11-28,Returning,33,5,4,2,4,High-Value,Active,No,129.66
+RH-19510,Rick Huthwaite,Home Office,5973.97,0.0,6979.18,2016-09-19,Lost,468,6,1,2,5,At-Risk,High Risk,No,-5973.97
+RH-19555,Ritsa Hightower,Consumer,732.16,0.0,740.38,2016-07-29,Lost,520,2,1,1,1,Lost,High Risk,No,-732.16
+RH-19600,Rob Haberlin,Consumer,29.0,0.0,2085.74,2016-07-14,Lost,535,3,1,1,3,At-Risk,High Risk,No,-29.0
+RK-19300,Ralph Kennedy,Consumer,0.0,12.19,1460.19,2017-09-02,Returning,120,3,2,1,2,Lost,Low Risk,No,12.19
+RL-19615,Rob Lucas,Consumer,2430.01,1968.92,6234.91,2017-08-31,Retained,122,8,2,3,5,At-Risk,Low Risk,No,-461.08
+RM-19375,Raymond Messe,Consumer,570.55,637.18,1453.47,2017-01-19,Retained,346,6,1,2,2,Lost,Medium Risk,No,66.63
+RM-19675,Robert Marley,Home Office,0.0,2970.43,5979.1,2017-12-24,Returning,7,5,5,2,5,High-Value,Active,No,2970.43
+RM-19750,Roland Murray,Consumer,0.0,98.35,98.35,2017-03-06,New,300,1,1,1,1,Lost,Medium Risk,No,98.35
+RO-19780,Rose O'Brian,Consumer,219.62,1772.31,3815.48,2017-11-25,Retained,36,7,4,3,4,High-Value,Active,No,1552.68
+RP-19270,Rachel Payne,Corporate,33.44,0.0,954.65,2016-08-21,Lost,497,4,1,1,1,Lost,High Risk,No,-33.44
+RP-19390,Resi Pölking,Consumer,448.79,120.04,5153.08,2017-11-27,Retained,34,12,4,5,5,High-Value,Active,Yes,-328.75
+RP-19855,Roy Phan,Corporate,586.78,141.76,2170.72,2017-12-02,Retained,29,8,4,3,3,Potential Loyalist,Active,Yes,-445.02
+RR-19315,Ralph Ritter,Consumer,7.38,608.55,615.93,2017-12-11,Retained,20,2,5,1,1,Potential Loyalist,Active,No,601.17
+RR-19525,Rick Reed,Corporate,280.36,373.94,3302.26,2017-07-13,Retained,171,6,2,2,4,At-Risk,Low Risk,No,93.58
+RS-19420,Ricardo Sperren,Corporate,32.04,1971.87,3221.29,2017-10-15,Retained,77,5,3,2,4,High-Value,Active,No,1939.83
+RS-19765,Roland Schwarz,Corporate,0.0,2128.81,4159.77,2017-11-24,Returning,37,8,4,3,4,High-Value,Active,No,2128.81
+RS-19870,Roy Skaria,Home Office,9.65,12.68,22.33,2017-12-11,Retained,20,2,5,1,1,Potential Loyalist,Active,No,3.03
+RW-19540,Rick Wilson,Corporate,0.0,6193.45,7397.4,2017-09-01,Returning,121,7,2,3,5,At-Risk,Low Risk,No,6193.45
+RW-19630,Rob Williams,Corporate,2229.27,967.19,3279.75,2017-10-02,Retained,90,9,3,4,4,High-Value,Active,Yes,-1262.08
+RW-19690,Robert Waldorf,Consumer,3.28,3492.36,3495.65,2017-10-12,Retained,80,5,3,2,4,High-Value,Active,No,3489.08
+SA-20830,Sue Ann Reed,Consumer,65.94,1216.51,4767.34,2017-10-28,Retained,64,10,3,4,5,High-Value,Active,No,1150.56
+SB-20170,Sarah Bern,Consumer,0.0,1309.45,1348.02,2017-06-12,Returning,202,3,2,1,2,Lost,Medium Risk,No,1309.45
+SB-20185,Sarah Brown,Consumer,0.0,492.2,6411.0,2017-06-25,Returning,189,6,2,2,5,At-Risk,Medium Risk,No,492.2
+SB-20290,Sean Braxton,Corporate,103.97,1410.34,8057.89,2017-11-13,Retained,48,7,4,3,5,High-Value,Active,No,1306.37
+SC-20020,Sam Craven,Consumer,0.0,0.0,3362.96,2015-11-10,Inactive before 2016,782,5,1,2,4,At-Risk,High Risk,No,0.0
+SC-20050,Sample Company A,Home Office,937.09,418.12,4624.57,2017-11-20,Retained,41,9,4,4,5,High-Value,Active,Yes,-518.97
+SC-20095,Sanjit Chand,Consumer,996.8,12.7,14142.33,2017-01-15,Retained,350,9,1,4,5,At-Risk,Medium Risk,Yes,-984.1
+SC-20230,Scot Coram,Corporate,4355.9,16.06,4371.96,2017-08-03,Retained,150,4,2,1,5,At-Risk,Low Risk,Yes,-4339.84
+SC-20260,Scott Cohen,Corporate,0.0,946.79,3729.79,2017-06-26,Returning,188,8,2,3,4,At-Risk,Medium Risk,No,946.79
+SC-20305,Sean Christensen,Consumer,83.72,762.83,3979.06,2017-12-01,Retained,30,7,4,3,4,High-Value,Active,No,679.11
+SC-20380,Shahid Collister,Consumer,15.62,5259.49,5992.54,2017-11-30,Retained,31,9,4,4,5,High-Value,Active,No,5243.86
+SC-20440,Shaun Chance,Corporate,0.0,502.69,1875.0,2017-11-24,Returning,37,7,4,3,3,Potential Loyalist,Active,No,502.69
+SC-20575,Sonia Cooley,Consumer,0.0,204.43,902.73,2017-09-29,Returning,93,5,3,2,1,Needs Attention,Low Risk,No,204.43
+SC-20680,Steve Carroll,Home Office,259.15,71.98,1254.64,2017-08-26,Retained,127,6,2,2,2,Lost,Low Risk,Yes,-187.17
+SC-20695,Steve Chapman,Corporate,1480.91,214.41,2576.41,2017-10-02,Retained,90,10,3,4,3,Loyal,Active,Yes,-1266.5
+SC-20725,Steven Cartwright,Consumer,869.3,1459.68,5226.21,2017-06-26,Retained,188,11,2,5,5,At-Risk,Medium Risk,No,590.38
+SC-20770,Stewart Carmichael,Corporate,3339.95,769.09,4492.66,2017-11-19,Retained,42,7,4,3,5,High-Value,Active,Yes,-2570.86
+SC-20800,Stuart Calhoun,Consumer,66.3,6.63,279.26,2017-11-30,Retained,31,4,4,1,1,Potential Loyalist,Active,Yes,-59.67
+SC-20845,Sung Chung,Consumer,14.11,266.52,280.63,2017-08-21,Retained,132,2,2,1,1,Lost,Low Risk,No,252.41
+SD-20485,Shirley Daniels,Home Office,53.37,703.76,6121.11,2017-06-13,Retained,201,9,2,4,5,At-Risk,Medium Risk,No,650.39
+SE-20110,Sanjit Engle,Consumer,9879.22,1545.76,12209.44,2017-12-21,Retained,10,11,5,5,5,High-Value,Active,Yes,-8333.46
+SF-20065,Sandra Flanagan,Consumer,34.94,302.06,763.55,2017-11-01,Retained,60,7,3,3,1,Needs Attention,Active,No,267.12
+SF-20200,Sarah Foster,Consumer,54.7,2909.23,3422.79,2017-11-01,Retained,60,9,3,4,4,High-Value,Active,No,2854.53
+SF-20965,Sylvia Foulston,Corporate,1403.92,237.34,3336.54,2017-11-12,Retained,49,9,4,4,4,High-Value,Active,Yes,-1166.58
+SG-20080,Sandra Glassco,Consumer,0.0,839.43,3406.58,2017-12-22,Returning,9,3,5,1,4,High-Value,Active,No,839.43
+SG-20470,Sheri Gordon,Consumer,26.35,1044.63,1884.8,2017-06-30,Retained,184,8,2,3,3,At-Risk,Medium Risk,No,1018.28
+SG-20605,Speros Goranitis,Consumer,0.0,123.89,3124.83,2017-09-13,Returning,109,6,2,2,4,At-Risk,Low Risk,No,123.89
+SG-20890,Susan Gilcrest,Corporate,19.65,17.8,47.95,2017-05-18,Retained,227,3,1,1,1,Lost,Medium Risk,No,-1.85
+SH-19975,Sally Hughsby,Corporate,1563.58,907.91,3406.84,2017-12-01,Retained,30,13,4,5,4,High-Value,Active,No,-655.68
+SH-20395,Shahid Hopkins,Consumer,2.21,341.58,2180.72,2017-12-07,Retained,24,10,5,4,3,Loyal,Active,No,339.36
+SH-20635,Stefanie Holloman,Corporate,0.0,0.0,2096.39,2015-11-26,Inactive before 2016,766,2,1,1,3,At-Risk,High Risk,No,0.0
+SJ-20125,Sanjit Jacobs,Home Office,848.36,2337.79,3949.66,2017-09-26,Retained,96,12,3,5,4,High-Value,Low Risk,No,1489.43
+SJ-20215,Sarah Jordon,Consumer,1.96,964.8,1341.04,2017-12-01,Retained,30,6,4,2,2,Potential Loyalist,Active,No,962.84
+SJ-20500,Shirley Jackson,Consumer,968.4,97.26,1318.78,2017-04-21,Retained,254,5,1,2,2,Lost,Medium Risk,Yes,-871.14
+SK-19990,Sally Knutson,Consumer,7.16,876.25,883.41,2017-12-22,Retained,9,3,5,1,1,Potential Loyalist,Active,No,869.09
+SL-20155,Sara Luxemburg,Home Office,6.48,1704.25,3053.01,2017-10-21,Retained,71,7,3,3,4,High-Value,Active,No,1697.77
+SM-20005,Sally Matthias,Consumer,103.32,0.0,244.49,2016-11-04,Lost,422,4,1,1,1,Lost,High Risk,No,-103.32
+SM-20320,Sean Miller,Home Office,0.0,534.42,25043.05,2017-10-12,Returning,80,5,3,2,5,High-Value,Active,No,534.42
+SM-20905,Susan MacKendrick,Consumer,1043.04,0.0,1043.04,2016-05-03,Lost,607,1,1,1,2,Lost,High Risk,No,-1043.04
+SM-20950,Suzanne McNair,Corporate,191.57,1108.02,5563.39,2017-12-05,Retained,26,12,5,5,5,High-Value,Active,No,916.45
+SN-20560,Skye Norling,Home Office,547.97,792.49,1860.42,2017-09-10,Retained,112,6,2,2,3,At-Risk,Low Risk,No,244.52
+SN-20710,Steve Nguyen,Home Office,1308.89,254.6,3127.96,2017-10-12,Retained,80,7,3,3,4,High-Value,Active,Yes,-1054.29
+SO-20335,Sean O'Donnell,Consumer,0.0,828.06,2602.58,2017-12-01,Returning,30,6,4,2,3,Potential Loyalist,Active,No,828.06
+SP-20545,Sibella Parks,Corporate,1024.63,273.7,1306.09,2017-02-06,Retained,328,6,1,2,2,Lost,Medium Risk,Yes,-750.93
+SP-20620,Stefania Perrino,Corporate,1475.58,3136.67,5440.32,2017-11-13,Retained,48,9,4,4,5,High-Value,Active,No,1661.08
+SP-20650,Stephanie Phelps,Corporate,1346.66,0.0,1872.44,2016-12-09,Lost,387,9,1,4,3,At-Risk,High Risk,No,-1346.66
+SP-20860,Sung Pak,Corporate,2904.57,74.92,4282.94,2017-10-12,Retained,80,10,3,4,5,High-Value,Active,Yes,-2829.65
+SP-20920,Susan Pistek,Consumer,3597.84,339.03,3990.69,2017-10-21,Retained,71,6,3,2,4,High-Value,Active,Yes,-3258.8
+SR-20425,Sharelle Roach,Home Office,0.0,3020.54,3233.48,2017-12-22,Returning,9,5,5,2,4,High-Value,Active,No,3020.54
+SR-20740,Steven Roelle,Home Office,389.67,3505.84,4345.89,2017-06-17,Retained,197,8,2,3,5,At-Risk,Medium Risk,No,3116.17
+SS-20140,Saphhira Shifley,Corporate,21.12,1157.62,1324.03,2017-12-15,Retained,16,8,5,3,2,Potential Loyalist,Active,No,1136.5
+SS-20410,Shahid Shariari,Consumer,0.0,212.66,3056.81,2017-09-11,Returning,111,6,2,2,4,At-Risk,Low Risk,No,212.66
+SS-20515,Shirley Schmidt,Home Office,47.97,0.0,613.4,2016-08-26,Lost,492,3,1,1,1,Lost,High Risk,No,-47.97
+SS-20590,Sonia Sunley,Consumer,322.94,0.0,418.49,2016-10-24,Lost,433,6,1,2,1,Lost,High Risk,No,-322.94
+SS-20875,Sung Shariari,Consumer,114.84,42.91,964.64,2017-09-01,Retained,121,5,2,2,2,Lost,Low Risk,Yes,-71.93
+ST-20530,Shui Tom,Consumer,0.0,50.69,433.34,2017-08-27,Returning,126,7,2,3,1,At-Risk,Low Risk,No,50.69
+SU-20665,Stephanie Ulpright,Home Office,182.94,2259.62,2595.36,2017-12-10,Retained,21,7,5,3,3,Potential Loyalist,Active,No,2076.68
+SV-20365,Seth Vernon,Consumer,1041.21,8459.94,11470.95,2017-09-20,Retained,102,10,3,4,5,High-Value,Low Risk,No,7418.72
+SV-20785,Stewart Visinsky,Consumer,1119.15,35.73,4105.3,2017-02-13,Retained,321,9,1,4,4,At-Risk,Medium Risk,Yes,-1083.42
+SV-20815,Stuart Van,Corporate,31.01,11.68,1271.09,2017-10-15,Retained,77,4,3,1,2,Needs Attention,Active,Yes,-19.33
+SV-20935,Susan Vittorini,Consumer,286.03,1617.46,1903.49,2017-12-28,Retained,3,8,5,3,3,Potential Loyalist,Active,No,1331.44
+SW-20245,Scot Wooten,Consumer,179.86,668.06,1085.08,2017-10-10,Retained,82,7,3,3,2,Needs Attention,Active,No,488.2
+SW-20275,Scott Williamson,Consumer,885.57,1058.7,1966.65,2017-11-30,Retained,31,6,4,2,3,Potential Loyalist,Active,No,173.13
+SW-20350,Sean Wendt,Home Office,552.23,466.81,1019.04,2017-07-21,Retained,163,3,2,1,2,Lost,Low Risk,No,-85.42
+SW-20455,Shaun Weien,Consumer,1001.58,299.89,2921.54,2017-07-21,Retained,163,7,2,3,4,At-Risk,Low Risk,Yes,-701.69
+SW-20755,Steven Ward,Corporate,663.96,0.0,758.7,2016-07-14,Lost,535,2,1,1,1,Lost,High Risk,No,-663.96
+SZ-20035,Sam Zeldin,Home Office,174.87,1555.16,3625.33,2017-11-25,Retained,36,11,4,5,4,High-Value,Active,No,1380.29
+TA-21385,Tom Ashbrook,Home Office,84.27,13723.5,14595.62,2017-10-22,Retained,70,4,3,1,5,High-Value,Active,No,13639.23
+TB-21055,Ted Butterfield,Consumer,1204.86,263.02,1467.88,2017-09-02,Retained,120,5,2,2,2,Lost,Low Risk,Yes,-941.85
+TB-21175,Thomas Boland,Corporate,237.81,3291.07,3589.3,2017-11-02,Retained,59,4,3,1,4,High-Value,Active,No,3053.26
+TB-21190,Thomas Brumley,Home Office,0.0,42.72,816.17,2017-11-11,Returning,50,4,4,1,1,Potential Loyalist,Active,No,42.72
+TB-21250,Tim Brockman,Consumer,520.85,147.64,1602.38,2017-01-15,Retained,350,7,1,3,2,At-Risk,Medium Risk,Yes,-373.22
+TB-21280,Toby Braunhardt,Consumer,1396.94,0.0,2198.45,2016-05-26,Lost,584,6,1,2,3,At-Risk,High Risk,No,-1396.94
+TB-21355,Todd Boyes,Corporate,194.18,640.15,834.33,2017-08-06,Retained,147,5,2,2,1,Lost,Low Risk,No,445.96
+TB-21400,Tom Boeckenhauer,Consumer,81.2,890.28,9133.99,2017-06-11,Retained,203,7,2,3,5,At-Risk,Medium Risk,No,809.08
+TB-21520,Tracy Blumstein,Consumer,14.37,92.56,4737.49,2017-09-14,Retained,108,9,2,4,5,At-Risk,Low Risk,No,78.19
+TB-21595,Troy Blackwell,Consumer,1212.8,2.91,1387.56,2017-03-20,Retained,286,5,1,2,2,Lost,Medium Risk,Yes,-1209.89
+TB-21625,Trudy Brown,Consumer,242.69,1929.17,2797.67,2017-11-30,Retained,31,9,4,4,4,High-Value,Active,No,1686.48
+TC-20980,Tamara Chand,Corporate,18344.05,0.0,19052.22,2016-11-26,Lost,400,5,1,2,5,At-Risk,High Risk,No,-18344.05
+TC-21145,Theresa Coyne,Corporate,0.0,1038.26,1038.26,2017-09-15,New,107,1,2,1,2,Lost,Low Risk,No,1038.26
+TC-21295,Toby Carlisle,Consumer,695.7,1237.9,4266.81,2017-12-03,Retained,28,8,4,3,4,High-Value,Active,No,542.2
+TC-21475,Tony Chapman,Home Office,151.69,891.95,1244.98,2017-07-30,Retained,154,9,2,4,2,At-Risk,Low Risk,No,740.26
+TC-21535,Tracy Collins,Home Office,554.99,53.17,742.56,2017-12-26,Retained,5,7,5,3,1,Potential Loyalist,Active,Yes,-501.81
+TD-20995,Tamara Dahlen,Consumer,1167.06,173.44,1434.55,2017-11-23,Retained,38,9,4,4,2,Loyal,Active,Yes,-993.61
+TG-21310,Toby Gnade,Consumer,2054.91,137.94,3058.37,2017-01-27,Retained,338,5,1,2,4,At-Risk,Medium Risk,Yes,-1916.97
+TG-21640,Trudy Glocke,Consumer,0.0,248.82,2074.66,2017-09-07,Returning,115,4,2,1,3,At-Risk,Low Risk,No,248.82
+TH-21100,Thea Hendricks,Consumer,27.86,160.78,2422.82,2017-01-20,Retained,345,5,1,2,3,At-Risk,Medium Risk,No,132.92
+TH-21115,Thea Hudgings,Corporate,2040.15,891.5,2942.77,2017-11-02,Retained,59,4,3,1,4,High-Value,Active,Yes,-1148.64
+TH-21235,Tiffany House,Corporate,254.28,655.15,1022.2,2017-09-04,Retained,118,8,2,3,2,At-Risk,Low Risk,No,400.87
+TH-21550,Tracy Hopkins,Home Office,0.0,2592.05,4234.1,2017-10-19,Returning,73,7,3,3,4,High-Value,Active,No,2592.05
+TM-21010,Tamara Manning,Consumer,0.0,536.34,2955.23,2017-09-18,Returning,104,8,3,3,4,High-Value,Low Risk,No,536.34
+TM-21490,Tony Molinari,Consumer,0.0,1094.68,1094.68,2017-08-22,New,131,3,2,1,2,Lost,Low Risk,No,1094.68
+TN-21040,Tanja Norvell,Home Office,2327.91,104.75,3130.22,2017-10-01,Retained,91,7,3,3,4,High-Value,Low Risk,Yes,-2223.16
+TP-21130,Theone Pippenger,Consumer,1575.39,2840.65,4454.06,2017-12-22,Retained,9,9,5,4,5,High-Value,Active,No,1265.26
+TP-21415,Tom Prescott,Consumer,179.54,4826.88,5329.0,2017-09-17,Retained,105,5,2,2,5,At-Risk,Low Risk,No,4647.34
+TP-21565,Tracy Poddar,Corporate,1503.11,337.69,1936.64,2017-01-14,Retained,351,4,1,1,3,At-Risk,Medium Risk,Yes,-1165.42
+TR-21325,Toby Ritter,Consumer,367.95,249.79,675.94,2017-06-20,Retained,194,5,2,2,1,Lost,Medium Risk,No,-118.16
+TS-21085,Thais Sissman,Consumer,0.0,2.81,4.83,2017-01-07,Returning,358,2,1,1,1,Lost,Medium Risk,No,2.81
+TS-21160,Theresa Swint,Corporate,1025.61,0.0,2163.62,2016-08-13,Lost,505,6,1,2,3,At-Risk,High Risk,No,-1025.61
+TS-21205,Thomas Seio,Corporate,1085.69,2942.78,5371.09,2017-06-15,Retained,199,7,2,3,5,At-Risk,Medium Risk,No,1857.1
+TS-21340,Toby Swindell,Consumer,0.0,17.61,974.78,2017-05-18,Returning,227,5,1,2,2,Lost,Medium Risk,No,17.61
+TS-21370,Todd Sumrall,Corporate,0.0,6702.29,11891.75,2017-11-24,Returning,37,6,4,2,5,High-Value,Active,No,6702.29
+TS-21430,Tom Stivers,Corporate,38.62,101.75,2054.14,2017-07-11,Retained,173,5,2,2,3,At-Risk,Low Risk,No,63.13
+TS-21505,Tony Sayre,Consumer,642.02,868.95,2243.27,2017-12-19,Retained,12,6,5,2,3,Potential Loyalist,Active,No,226.93
+TS-21610,Troy Staebel,Consumer,310.02,1657.31,2820.42,2017-11-05,Retained,56,7,3,3,4,High-Value,Active,No,1347.28
+TS-21655,Trudy Schmidt,Consumer,870.04,1475.69,3368.09,2017-05-06,Retained,239,5,1,2,4,At-Risk,Medium Risk,No,605.65
+TT-21070,Ted Trevino,Consumer,5.98,3813.17,4915.6,2017-11-29,Retained,32,7,4,3,5,High-Value,Active,No,3807.19
+TT-21220,Thomas Thornton,Consumer,206.58,742.49,1427.04,2017-06-30,Retained,184,8,2,3,2,At-Risk,Medium Risk,No,535.92
+TT-21265,Tim Taslimi,Corporate,116.4,0.0,439.5,2016-11-19,Lost,407,3,1,1,1,Lost,High Risk,No,-116.4
+TT-21460,Tonja Turnell,Home Office,23.95,3261.74,5364.81,2017-12-18,Retained,13,7,5,3,5,High-Value,Active,No,3237.79
+TW-21025,Tamara Willingham,Home Office,361.1,342.4,5278.83,2017-10-27,Retained,65,7,3,3,5,High-Value,Active,No,-18.7
+TZ-21580,Tracy Zic,Consumer,492.85,5.16,1707.29,2017-11-25,Retained,36,4,4,1,2,Potential Loyalist,Active,Yes,-487.69
+VB-21745,Victoria Brennan,Corporate,924.09,674.32,2005.6,2017-11-06,Retained,55,6,3,2,3,Needs Attention,Active,No,-249.77
+VD-21670,Valerie Dominguez,Consumer,185.88,0.0,6442.25,2016-05-28,Lost,582,6,1,2,5,At-Risk,High Risk,No,-185.88
+VF-21715,Vicky Freymann,Home Office,0.0,174.36,847.94,2017-12-17,Returning,14,5,5,2,1,Potential Loyalist,Active,No,174.36
+VG-21790,Vivek Gonzalez,Consumer,211.17,327.67,846.01,2017-07-29,Retained,155,6,2,2,1,Lost,Low Risk,No,116.5
+VG-21805,Vivek Grady,Corporate,86.9,8.94,427.37,2017-03-19,Retained,287,5,1,2,1,Lost,Medium Risk,Yes,-77.96
+VM-21685,Valerie Mitchum,Home Office,1394.91,762.14,2454.87,2017-11-06,Retained,55,7,3,3,3,Needs Attention,Active,No,-632.77
+VM-21835,Vivian Mathis,Consumer,349.59,14.82,380.69,2017-09-04,Retained,118,5,2,2,1,Lost,Low Risk,Yes,-334.77
+VP-21730,Victor Preis,Home Office,0.0,974.9,993.9,2017-11-30,Returning,31,3,4,1,2,Potential Loyalist,Active,No,974.9
+VP-21760,Victoria Pisteka,Corporate,198.67,1893.79,3360.53,2017-10-16,Retained,76,7,3,3,4,High-Value,Active,No,1695.12
+VS-21820,Vivek Sundaresam,Consumer,187.23,171.29,1055.98,2017-05-23,Retained,222,4,2,1,2,Lost,Medium Risk,No,-15.94
+VT-21700,Valerie Takahito,Home Office,0.0,0.0,1736.6,2015-04-05,Inactive before 2016,1001,2,1,1,2,Lost,High Risk,No,0.0
+VW-21775,Victoria Wilson,Corporate,1121.16,1947.08,6134.04,2017-12-02,Retained,29,10,4,4,5,High-Value,Active,No,825.92
+WB-21850,William Brown,Consumer,2094.49,1237.73,6160.1,2017-12-10,Retained,21,11,5,5,5,High-Value,Active,No,-856.76
+XP-21865,Xylona Preis,Consumer,816.38,449.31,2374.66,2017-11-17,Retained,44,11,4,5,3,Loyal,Active,No,-367.07
+YC-21895,Yoseph Carroll,Corporate,1571.48,750.68,5454.35,2017-12-26,Retained,5,5,5,2,5,High-Value,Active,Yes,-820.8
+YS-21880,Yana Sorensen,Corporate,0.0,5340.26,6720.44,2017-12-21,Returning,10,8,5,3,5,High-Value,Active,No,5340.26
+ZC-21910,Zuschuss Carroll,Consumer,3215.73,227.07,8025.71,2017-11-06,Retained,55,13,3,5,5,High-Value,Active,Yes,-2988.67
+ZD-21925,Zuschuss Donatelli,Consumer,1187.74,61.44,1493.94,2017-06-11,Retained,203,5,2,2,2,Lost,Medium Risk,Yes,-1126.3
